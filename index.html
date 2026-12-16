@@ -160,7 +160,12 @@
     .topic ul[data-level="hl"] > li::marker { content: ""; }
     .topic li > .hl-tag { position: absolute; left: -2.45rem; top: .22rem; }
     .source-equation math { math-style: normal; }
-    .topic .source-equation { max-width: 100%; overflow-x: auto; padding: .12em 0; }
+    .topic .source-equation { padding: .12em 0; }
+    @media screen and (max-width: 28rem) {
+      #section-3-2-outcome-1-part-6 .source-equation {
+        display: block; overflow-x: auto; overflow-y: hidden; padding-block: .4em;
+      }
+    }
     .topic h4 { break-after: avoid; }
     @media print {
       .hl-tag, .topic .level-heading { color: black; border-color: #444; background: transparent; }
