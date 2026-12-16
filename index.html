@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Learning Outcomes · Higher Level · Leaving Certificate Mathematics</title>
-  <meta name="description" content="Leaving Certificate Mathematics Higher Level learning outcomes only, grouped by the five syllabus strands.">
+  <title>Leaving Certificate Mathematics Ordinary Level and Higher Level Learning Outcomes</title>
+  <meta name="description" content="Ordinary Level and Higher Level learning outcomes for Leaving Certificate Mathematics, grouped by strand.">
   <link rel="icon" type="image/svg+xml" href="https://ronandownes.github.io/well-connected-mark.svg">
   <style>
     :root {
@@ -26,11 +26,11 @@
     .wrap { width: min(72rem, calc(100% - 2 * clamp(1.05rem, 5vw, 3.5rem))); margin-inline: auto; }
     .skip { position: absolute; top: .4rem; left: .4rem; padding: .5rem; background: white; z-index: 4; }
     .skip:not(:focus) { clip-path: inset(100%); }
-    .masthead { padding: clamp(1.7rem, 5vw, 3.9rem) 0 clamp(1.3rem, 3.1vw, 2.45rem); border-bottom: 1px solid var(--ink); }
+    .masthead { padding: clamp(.85rem, 2vw, 1.4rem) 0; border-bottom: 1px solid var(--ink); }
     .identity { display: flex; align-items: center; gap: .55em; margin: 0; font-size: clamp(1.1rem, 2.2vw, 1.54rem); }
     .brand-mark { width: 1.42em; height: 1.42em; flex: none; }
     h1, h2, h3 { margin: 0; line-height: 1.17; }
-    h1 { margin-top: .33em; font-size: clamp(2.08rem, 5.2vw, 3.72rem); letter-spacing: -.035em; text-wrap: balance; }
+    .identity h1 { font-size: inherit; font-weight: 400; line-height: 1.3; text-wrap: balance; }
     .spread { display: grid; grid-template-columns: minmax(15rem, 28%) minmax(0, 1fr); gap: clamp(1.6rem, 3.5vw, 3.1rem); align-items: start; }
     .strand-index { position: sticky; top: 1.1rem; margin-top: 1.55rem; min-width: 0; font-family: var(--sans); --toggle-size: 2.2rem; }
     .strand-index summary { cursor: pointer; list-style: none; }
@@ -92,10 +92,6 @@
       main :is(.strand, .topic, .anchor, h3, li, h4, .item-tail, details.common)[id] { scroll-margin-top: 3.45rem; }
       .credit p { margin-right: 2.8rem; }
     }
-    @media (max-width: 34rem) {
-      h1 { font-size: clamp(1.52rem, 7.3vw, 2.45rem); }
-      h1 span { display: block; }
-    }
     @page { size: A4; margin: 16mm 18mm; }
     @media print {
       body { font: 11pt/1.34 Georgia, serif; color: black; }
@@ -104,7 +100,6 @@
       .skip, .strand-index, #view { display: none !important; }
       .masthead { padding: 0 0 4mm; }
       .identity { font-size: 12pt; }
-      h1 { font-size: 23pt; }
       h2 { font-size: 18pt; break-after: avoid; }
       .strand { padding: 5mm 0 4mm; }
       .strand-label, .code, .topic li::marker, a { color: black; }
@@ -138,7 +133,6 @@
     }
   .identity a{display:inline-flex;align-items:center}.identity a .brand-mark{display:block}
     .strand-index, .skip, #view { -webkit-user-select: none; user-select: none; }
-    .level-key { max-width: 70ch; margin: .95rem 0 0; font: 1rem/1.5 var(--sans); }
     .level-break {
       display: flex; align-items: center; gap: .75rem; max-width: 100%;
       color: #355b50; font: 400 .86rem/1.5 var(--sans);
@@ -164,7 +158,6 @@
     }
     .topic h4 { break-after: avoid; }
     @media print {
-      .level-key { font-size: 10pt; }
       .topic .source-equation { overflow: visible; }
     }
   </style>
@@ -172,10 +165,10 @@
 <body>
   <a class="skip" href="#outcomes">Skip to learning outcomes</a>
   <header id="contents" class="masthead wrap">
-    
-    <p class="identity"><a href="https://ronandownes.github.io/" title="Home — Well Connected" aria-label="Home — Well Connected"><img class="brand-mark" src="https://ronandownes.github.io/well-connected-mark.svg" alt=""></a> Leaving Certificate Mathematics</p>
-    <h1 id="home-title"><span>Higher Level</span> <span>Learning Outcomes</span></h1>
-    <p class="level-key">Shared outcomes come first. The Higher Level line marks where the additional work begins.</p>
+    <div class="identity">
+      <a href="https://ronandownes.github.io/" title="Home — Well Connected" aria-label="Home — Well Connected"><img class="brand-mark" src="https://ronandownes.github.io/well-connected-mark.svg" alt=""></a>
+      <h1 id="home-title">Leaving Certificate Mathematics Ordinary Level and Higher Level Learning Outcomes</h1>
+    </div>
   </header>
   <div class="spread wrap">
     <nav class="strand-index" id="strands" aria-label="Learning outcomes by strand">
