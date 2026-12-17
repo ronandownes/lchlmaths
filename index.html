@@ -149,11 +149,11 @@
     .topic .level-break { margin: 1rem 0 .45rem; }
     .index-list .level-break { margin: .55rem .25rem .25rem; gap: .5rem; font-size: .79rem; }
     .index-link.higher { font-weight: 700; }
-    .outcome-link.index-numbered { grid-template-columns: 3em minmax(0,1fr); column-gap: .35rem; }
-    .outcome-link .code { font-size: .9em; }
+    .outcome-link.index-numbered { grid-template-columns: 3.65em minmax(0,1fr); column-gap: .35rem; }
+    .outcome-link .code { font-size: .9em; white-space: nowrap; }
     .outcome-link.higher .code { color: inherit; }
     .topic .outcome-list:has(> li[data-ref]) { padding-left: 0; list-style: none; }
-    .topic .outcome-list > li[data-ref] { position: relative; padding-left: 3.15em; }
+    .topic .outcome-list > li[data-ref] { position: relative; padding-left: 3.5em; }
     .topic .outcome-list > li[data-ref]::before {
       content: attr(data-ref); position: absolute; left: 0; top: .22em; color: var(--muted);
       font: 400 .76em/1.53 var(--sans); font-variant-numeric: tabular-nums;
@@ -192,8 +192,8 @@
       <details id="strand-menu" open>
         <summary aria-label="Contents and learning outcomes" title="Contents and learning outcomes"><svg class="menu-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></summary>
         <ol class="index-tree" role="list">
-  <li class="index-branch"><a class="index-link branch-link index-numbered" href="#statistics-and-probability"><span class="nav-number">1</span> <span>Statistics and Probability</span></a>
-    <details class="index-group" open><summary aria-label="Topics in 1 Statistics and Probability" title="Topics in 1 Statistics and Probability"></summary><ul class="index-list" role="list">
+  <li class="index-branch"><a class="index-link branch-link index-numbered" href="#statistics-and-probability"><span class="nav-number">6</span> <span>Statistics and Probability</span></a>
+    <details class="index-group" open><summary aria-label="Topics in 6 Statistics and Probability" title="Topics in 6 Statistics and Probability"></summary><ul class="index-list" role="list">
       <li class="index-branch"><a class="index-link branch-link" href="#statistics-and-probability-common"><span>Shared skills</span></a>
         <details class="index-group"><summary aria-label="Shared skills in Statistics and Probability" title="Shared skills in Statistics and Probability"></summary><ul class="index-list" role="list">
           <li><a class="index-link outcome-link" href="#statistics-and-probability-common-outcome-1"><span>Patterns and conjectures</span></a></li>
@@ -204,101 +204,101 @@
           <li><a class="index-link outcome-link" href="#statistics-and-probability-common-outcome-6"><span>Mathematical formulation</span></a></li>
           <li><a class="index-link outcome-link" href="#statistics-and-probability-common-outcome-7"><span>Modelling</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-1"><span class="code">1.1</span> <span>Counting</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 1.1 Counting" title="Learning outcomes in 1.1 Counting"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-1-outcome-1" aria-label="1.11 n factorial"><span class="code">1.11</span> <span><i>n</i>!</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-1-outcome-2" aria-label="1.12 nPr, permutations"><span class="code">1.12</span> <span><i>n</i>P<i>r</i></span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-1"><span class="code">6.1</span> <span>Counting</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 6.1 Counting" title="Learning outcomes in 6.1 Counting"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-1-outcome-1" aria-label="6.11 n factorial"><span class="code">6.11</span> <span><i>n</i>!</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-1-outcome-2" aria-label="6.12 nPr, permutations"><span class="code">6.12</span> <span><i>n</i>P<i>r</i></span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-1-outcome-3" aria-label="1.13 nCr, combinations · Higher Level"><span class="code">1.13</span> <span><i>n</i>C<i>r</i></span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-1-outcome-4" aria-label="1.14 Binomial coefficients · Higher Level"><span class="code">1.14</span> <span>Binomial coefficients</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-1-outcome-3" aria-label="6.13 nCr, combinations · Higher Level"><span class="code">6.13</span> <span><i>n</i>C<i>r</i></span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-1-outcome-4" aria-label="6.14 Binomial coefficients · Higher Level"><span class="code">6.14</span> <span>Binomial coefficients</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-2"><span class="code">1.2</span> <span>Probability rules</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 1.2 Probability rules" title="Learning outcomes in 1.2 Probability rules"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-2-outcome-1"><span class="code">1.21</span> <span>Sample spaces</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-2-outcome-2"><span class="code">1.22</span> <span>Venn diagrams</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-2-outcome-3"><span class="code">1.23</span> <span>Expected value</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-2-outcome-4"><span class="code">1.24</span> <span>Fair games</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-2"><span class="code">6.2</span> <span>Probability rules</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 6.2 Probability rules" title="Learning outcomes in 6.2 Probability rules"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-2-outcome-1"><span class="code">6.21</span> <span>Sample spaces</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-2-outcome-2"><span class="code">6.22</span> <span>Venn diagrams</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-2-outcome-3"><span class="code">6.23</span> <span>Expected value</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-2-outcome-4"><span class="code">6.24</span> <span>Fair games</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-5" aria-label="1.25 AND / OR formulae · Higher Level"><span class="code">1.25</span> <span>AND / OR formulae</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-6" aria-label="1.26 Addition rule · Higher Level"><span class="code">1.26</span> <span>Addition rule</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-7" aria-label="1.27 Independent events · Higher Level"><span class="code">1.27</span> <span>Independent events</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-8" aria-label="1.28 P(A) × P(B | A) · Higher Level"><span class="code">1.28</span> <span>P(A) × P(B | A)</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-9" aria-label="1.29 With / without replacement · Higher Level"><span class="code">1.29</span> <span>With / without replacement</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-10" aria-label="1.210 P(A | B) vs P(B | A) · Higher Level"><span class="code">1.210</span> <span>P(A | B) vs P(B | A)</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-11" aria-label="1.211 Conditioning in context · Higher Level"><span class="code">1.211</span> <span>Conditioning in context</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-5" aria-label="6.25 AND / OR formulae · Higher Level"><span class="code">6.25</span> <span>AND / OR formulae</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-6" aria-label="6.26 Addition rule · Higher Level"><span class="code">6.26</span> <span>Addition rule</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-7" aria-label="6.27 Independent events · Higher Level"><span class="code">6.27</span> <span>Independent events</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-8" aria-label="6.28 P(A) × P(B | A) · Higher Level"><span class="code">6.28</span> <span>P(A) × P(B | A)</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-9" aria-label="6.29 With / without replacement · Higher Level"><span class="code">6.29</span> <span>With / without replacement</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-10" aria-label="6.210 P(A | B) vs P(B | A) · Higher Level"><span class="code">6.210</span> <span>P(A | B) vs P(B | A)</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-2-outcome-11" aria-label="6.211 Conditioning in context · Higher Level"><span class="code">6.211</span> <span>Conditioning in context</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-3"><span class="code">1.3</span> <span>Random processes</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 1.3 Random processes" title="Learning outcomes in 1.3 Random processes"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-3-outcome-1"><span class="code">1.31</span> <span>Independent events</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-3-outcome-2"><span class="code">1.32</span> <span>Bernoulli trials</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-3-outcome-3"><span class="code">1.33</span> <span>Up to 3 trials</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-3-outcome-4"><span class="code">1.34</span> <span>First success on trial n</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-3"><span class="code">6.3</span> <span>Random processes</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 6.3 Random processes" title="Learning outcomes in 6.3 Random processes"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-3-outcome-1"><span class="code">6.31</span> <span>Independent events</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-3-outcome-2"><span class="code">6.32</span> <span>Bernoulli trials</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-3-outcome-3"><span class="code">6.33</span> <span>Up to 3 trials</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-3-outcome-4"><span class="code">6.34</span> <span>First success on trial n</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-3-outcome-5" aria-label="1.35 k successes in n trials · Higher Level"><span class="code">1.35</span> <span>k successes in n trials</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-3-outcome-6" aria-label="1.36 kth success on trial n · Higher Level"><span class="code">1.36</span> <span>kth success on trial n</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-3-outcome-7" aria-label="1.37 Sampling simulations · Higher Level"><span class="code">1.37</span> <span>Sampling simulations</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-3-outcome-8" aria-label="1.38 Normal tables · Higher Level"><span class="code">1.38</span> <span>Normal tables</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-3-outcome-5" aria-label="6.35 k successes in n trials · Higher Level"><span class="code">6.35</span> <span>k successes in n trials</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-3-outcome-6" aria-label="6.36 kth success on trial n · Higher Level"><span class="code">6.36</span> <span>kth success on trial n</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-3-outcome-7" aria-label="6.37 Sampling simulations · Higher Level"><span class="code">6.37</span> <span>Sampling simulations</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-3-outcome-8" aria-label="6.38 Normal tables · Higher Level"><span class="code">6.38</span> <span>Normal tables</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-4"><span class="code">1.4</span> <span>Statistical reasoning</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 1.4 Statistical reasoning" title="Learning outcomes in 1.4 Statistical reasoning"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-4-outcome-1"><span class="code">1.41</span> <span>Population and sample</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-4-outcome-2"><span class="code">1.42</span> <span>Generalisability</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-4-outcome-3"><span class="code">1.43</span> <span>Bivariate data</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-4"><span class="code">6.4</span> <span>Statistical reasoning</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 6.4 Statistical reasoning" title="Learning outcomes in 6.4 Statistical reasoning"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-4-outcome-1"><span class="code">6.41</span> <span>Population and sample</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-4-outcome-2"><span class="code">6.42</span> <span>Generalisability</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-4-outcome-3"><span class="code">6.43</span> <span>Bivariate data</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-5"><span class="code">1.5</span> <span>Data collection</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 1.5 Data collection" title="Learning outcomes in 1.5 Data collection"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-5-outcome-1"><span class="code">1.51</span> <span>Simple random sample</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-5-outcome-2"><span class="code">1.52</span> <span>Representative samples</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-5-outcome-3"><span class="code">1.53</span> <span>Types of study</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-5-outcome-4"><span class="code">1.54</span> <span>Data collection plan</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-5"><span class="code">6.5</span> <span>Data collection</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 6.5 Data collection" title="Learning outcomes in 6.5 Data collection"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-5-outcome-1"><span class="code">6.51</span> <span>Simple random sample</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-5-outcome-2"><span class="code">6.52</span> <span>Representative samples</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-5-outcome-3"><span class="code">6.53</span> <span>Types of study</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-5-outcome-4"><span class="code">6.54</span> <span>Data collection plan</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-5-outcome-5" aria-label="1.55 Randomisation and controls · Higher Level"><span class="code">1.55</span> <span>Randomisation and controls</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-5-outcome-6" aria-label="1.56 Bias and ethics · Higher Level"><span class="code">1.56</span> <span>Bias and ethics</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-5-outcome-7" aria-label="1.57 Sampling methods · Higher Level"><span class="code">1.57</span> <span>Sampling methods</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-5-outcome-8" aria-label="1.58 Study design · Higher Level"><span class="code">1.58</span> <span>Study design</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-5-outcome-5" aria-label="6.55 Randomisation and controls · Higher Level"><span class="code">6.55</span> <span>Randomisation and controls</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-5-outcome-6" aria-label="6.56 Bias and ethics · Higher Level"><span class="code">6.56</span> <span>Bias and ethics</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-5-outcome-7" aria-label="6.57 Sampling methods · Higher Level"><span class="code">6.57</span> <span>Sampling methods</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-5-outcome-8" aria-label="6.58 Study design · Higher Level"><span class="code">6.58</span> <span>Study design</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-6"><span class="code">1.6</span> <span>Representing data</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 1.6 Representing data" title="Learning outcomes in 1.6 Representing data"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-1"><span class="code">1.61</span> <span>Data displays</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-2"><span class="code">1.62</span> <span>Symmetry and skew</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-3"><span class="code">1.63</span> <span>Comparing data sets</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-4"><span class="code">1.64</span> <span>Scatterplots</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-5"><span class="code">1.65</span> <span>Correlation, −1 to 1</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-6"><span class="code">1.66</span> <span>Matching r to plots</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-7"><span class="code">1.67</span> <span>Correlation ≠ causation</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-8"><span class="code">1.68</span> <span>SD and IQR</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-9"><span class="code">1.69</span> <span>SD by calculator</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-10"><span class="code">1.610</span> <span>Quartiles and IQR</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-11"><span class="code">1.611</span> <span>Interpreting IQR</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-12"><span class="code">1.612</span> <span>Identifying outliers</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-6"><span class="code">6.6</span> <span>Representing data</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 6.6 Representing data" title="Learning outcomes in 6.6 Representing data"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-1"><span class="code">6.61</span> <span>Data displays</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-2"><span class="code">6.62</span> <span>Symmetry and skew</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-3"><span class="code">6.63</span> <span>Comparing data sets</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-4"><span class="code">6.64</span> <span>Scatterplots</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-5"><span class="code">6.65</span> <span>Correlation, −1 to 1</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-6"><span class="code">6.66</span> <span>Matching r to plots</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-7"><span class="code">6.67</span> <span>Correlation ≠ causation</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-8"><span class="code">6.68</span> <span>SD and IQR</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-9"><span class="code">6.69</span> <span>SD by calculator</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-10"><span class="code">6.610</span> <span>Quartiles and IQR</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-11"><span class="code">6.611</span> <span>Interpreting IQR</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-6-outcome-12"><span class="code">6.612</span> <span>Identifying outliers</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-13" aria-label="1.613 Centre and spread · Higher Level"><span class="code">1.613</span> <span>Centre and spread</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-14" aria-label="1.614 Line of best fit · Higher Level"><span class="code">1.614</span> <span>Line of best fit</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-15" aria-label="1.615 Predictions · Higher Level"><span class="code">1.615</span> <span>Predictions</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-16" aria-label="1.616 Calculating r · Higher Level"><span class="code">1.616</span> <span>Calculating r</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-17" aria-label="1.617 Effects of outliers · Higher Level"><span class="code">1.617</span> <span>Effects of outliers</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-18" aria-label="1.618 Percentiles · Higher Level"><span class="code">1.618</span> <span>Percentiles</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-13" aria-label="6.613 Centre and spread · Higher Level"><span class="code">6.613</span> <span>Centre and spread</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-14" aria-label="6.614 Line of best fit · Higher Level"><span class="code">6.614</span> <span>Line of best fit</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-15" aria-label="6.615 Predictions · Higher Level"><span class="code">6.615</span> <span>Predictions</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-16" aria-label="6.616 Calculating r · Higher Level"><span class="code">6.616</span> <span>Calculating r</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-17" aria-label="6.617 Effects of outliers · Higher Level"><span class="code">6.617</span> <span>Effects of outliers</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-6-outcome-18" aria-label="6.618 Percentiles · Higher Level"><span class="code">6.618</span> <span>Percentiles</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-7"><span class="code">1.7</span> <span>Statistical inference</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 1.7 Statistical inference" title="Learning outcomes in 1.7 Statistical inference"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-1"><span class="code">1.71</span> <span>Sampling variability</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-2"><span class="code">1.72</span> <span>Estimating variability</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-3"><span class="code">1.73</span> <span>Interpreting results</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-4"><span class="code">1.74</span> <span>Histograms</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-5"><span class="code">1.75</span> <span>Empirical rule</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-6"><span class="code">1.76</span> <span>Hypothesis tests</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-7"><span class="code">1.77</span> <span>Margin of error</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-8"><span class="code">1.78</span> <span>Testing a proportion</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-1-7"><span class="code">6.7</span> <span>Statistical inference</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 6.7 Statistical inference" title="Learning outcomes in 6.7 Statistical inference"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-1"><span class="code">6.71</span> <span>Sampling variability</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-2"><span class="code">6.72</span> <span>Estimating variability</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-3"><span class="code">6.73</span> <span>Interpreting results</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-4"><span class="code">6.74</span> <span>Histograms</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-5"><span class="code">6.75</span> <span>Empirical rule</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-6"><span class="code">6.76</span> <span>Hypothesis tests</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-7"><span class="code">6.77</span> <span>Margin of error</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-1-7-outcome-8"><span class="code">6.78</span> <span>Testing a proportion</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-7-outcome-9" aria-label="1.79 Confidence and width · Higher Level"><span class="code">1.79</span> <span>Confidence and width</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-7-outcome-10" aria-label="1.710 95% intervals · Higher Level"><span class="code">1.710</span> <span>95% intervals</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-7-outcome-11" aria-label="1.711 Sampling distributions · Higher Level"><span class="code">1.711</span> <span>Sampling distributions</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-7-outcome-12" aria-label="1.712 Two-tailed z-test · Higher Level"><span class="code">1.712</span> <span>Two-tailed z-test</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-7-outcome-13" aria-label="1.713 p-values · Higher Level"><span class="code">1.713</span> <span>p-values</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-7-outcome-9" aria-label="6.79 Confidence and width · Higher Level"><span class="code">6.79</span> <span>Confidence and width</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-7-outcome-10" aria-label="6.710 95% intervals · Higher Level"><span class="code">6.710</span> <span>95% intervals</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-7-outcome-11" aria-label="6.711 Sampling distributions · Higher Level"><span class="code">6.711</span> <span>Sampling distributions</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-7-outcome-12" aria-label="6.712 Two-tailed z-test · Higher Level"><span class="code">6.712</span> <span>Two-tailed z-test</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-1-7-outcome-13" aria-label="6.713 p-values · Higher Level"><span class="code">6.713</span> <span>p-values</span></a></li>
         </ul></details></li>
     </ul></details></li>
-  <li class="index-branch"><a class="index-link branch-link index-numbered" href="#geometry-and-trigonometry"><span class="nav-number">2</span> <span>Geometry and Trigonometry</span></a>
-    <details class="index-group" open><summary aria-label="Topics in 2 Geometry and Trigonometry" title="Topics in 2 Geometry and Trigonometry"></summary><ul class="index-list" role="list">
+  <li class="index-branch"><a class="index-link branch-link index-numbered" href="#geometry-and-trigonometry"><span class="nav-number">7</span> <span>Geometry and Trigonometry</span></a>
+    <details class="index-group" open><summary aria-label="Topics in 7 Geometry and Trigonometry" title="Topics in 7 Geometry and Trigonometry"></summary><ul class="index-list" role="list">
       <li class="index-branch"><a class="index-link branch-link" href="#geometry-and-trigonometry-common"><span>Shared skills</span></a>
         <details class="index-group"><summary aria-label="Shared skills in Geometry and Trigonometry" title="Shared skills in Geometry and Trigonometry"></summary><ul class="index-list" role="list">
           <li><a class="index-link outcome-link" href="#geometry-and-trigonometry-common-outcome-1"><span>Patterns and conjectures</span></a></li>
@@ -309,56 +309,56 @@
           <li><a class="index-link outcome-link" href="#geometry-and-trigonometry-common-outcome-6"><span>Mathematical formulation</span></a></li>
           <li><a class="index-link outcome-link" href="#geometry-and-trigonometry-common-outcome-7"><span>Modelling</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-2-1"><span class="code">2.1</span> <span>Synthetic geometry</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 2.1 Synthetic geometry" title="Learning outcomes in 2.1 Synthetic geometry"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-1-outcome-1"><span class="code">2.11</span> <span>Constructions 16–21</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-1-outcome-2"><span class="code">2.12</span> <span>Language of proof</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-1-outcome-3"><span class="code">2.13</span> <span>Theorems and corollaries</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-2-1"><span class="code">7.1</span> <span>Synthetic geometry</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 7.1 Synthetic geometry" title="Learning outcomes in 7.1 Synthetic geometry"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-1-outcome-1"><span class="code">7.11</span> <span>Constructions 16–21</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-1-outcome-2"><span class="code">7.12</span> <span>Language of proof</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-1-outcome-3"><span class="code">7.13</span> <span>Theorems and corollaries</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-1-outcome-4" aria-label="2.14 Construction 22 · Higher Level"><span class="code">2.14</span> <span>Construction 22</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-1-outcome-5" aria-label="2.15 Equivalence and contradiction · Higher Level"><span class="code">2.15</span> <span>Equivalence and contradiction</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-1-outcome-6" aria-label="2.16 Proving theorems 11–13 · Higher Level"><span class="code">2.16</span> <span>Proving theorems 11–13</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-1-outcome-4" aria-label="7.14 Construction 22 · Higher Level"><span class="code">7.14</span> <span>Construction 22</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-1-outcome-5" aria-label="7.15 Equivalence and contradiction · Higher Level"><span class="code">7.15</span> <span>Equivalence and contradiction</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-1-outcome-6" aria-label="7.16 Proving theorems 11–13 · Higher Level"><span class="code">7.16</span> <span>Proving theorems 11–13</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-2-2"><span class="code">2.2</span> <span>Co-ordinate geometry</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 2.2 Co-ordinate geometry" title="Learning outcomes in 2.2 Co-ordinate geometry"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-1"><span class="code">2.21</span> <span>Parallel / perpendicular</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-2"><span class="code">2.22</span> <span>ax + by + c = 0</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-3"><span class="code">2.23</span> <span>Slope problems</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-4"><span class="code">2.24</span> <span>Area of a triangle</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-5"><span class="code">2.25</span> <span>Circle with centre (h, k)</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-6"><span class="code">2.26</span> <span>Line and x² + y² = r²</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-2-2"><span class="code">7.2</span> <span>Co-ordinate geometry</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 7.2 Co-ordinate geometry" title="Learning outcomes in 7.2 Co-ordinate geometry"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-1"><span class="code">7.21</span> <span>Parallel / perpendicular</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-2"><span class="code">7.22</span> <span>ax + by + c = 0</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-3"><span class="code">7.23</span> <span>Slope problems</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-4"><span class="code">7.24</span> <span>Area of a triangle</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-5"><span class="code">7.25</span> <span>Circle with centre (h, k)</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-2-outcome-6"><span class="code">7.26</span> <span>Line and x² + y² = r²</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-2-outcome-7" aria-label="2.27 Distance and angles · Higher Level"><span class="code">2.27</span> <span>Distance and angles</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-2-outcome-8" aria-label="2.28 Internal division m : n · Higher Level"><span class="code">2.28</span> <span>Internal division m : n</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-2-outcome-9" aria-label="2.29 General circle equation · Higher Level"><span class="code">2.29</span> <span>General circle equation</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-2-outcome-10" aria-label="2.210 Line and circle problems · Higher Level"><span class="code">2.210</span> <span>Line and circle problems</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-2-outcome-7" aria-label="7.27 Distance and angles · Higher Level"><span class="code">7.27</span> <span>Distance and angles</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-2-outcome-8" aria-label="7.28 Internal division m : n · Higher Level"><span class="code">7.28</span> <span>Internal division m : n</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-2-outcome-9" aria-label="7.29 General circle equation · Higher Level"><span class="code">7.29</span> <span>General circle equation</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-2-outcome-10" aria-label="7.210 Line and circle problems · Higher Level"><span class="code">7.210</span> <span>Line and circle problems</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-2-3"><span class="code">2.3</span> <span>Trigonometry</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 2.3 Trigonometry" title="Learning outcomes in 2.3 Trigonometry"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-1"><span class="code">2.31</span> <span>Pythagoras in 2D</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-2"><span class="code">2.32</span> <span>½ab sin C</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-3"><span class="code">2.33</span> <span>Sine and cosine rules</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-4"><span class="code">2.34</span> <span>sin θ and cos θ</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-5"><span class="code">2.35</span> <span>tan θ</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-6"><span class="code">2.36</span> <span>Sectors and arcs</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-7"><span class="code">2.37</span> <span>Ratios in surd form</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-2-3"><span class="code">7.3</span> <span>Trigonometry</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 7.3 Trigonometry" title="Learning outcomes in 7.3 Trigonometry"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-1"><span class="code">7.31</span> <span>Pythagoras in 2D</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-2"><span class="code">7.32</span> <span>½ab sin C</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-3"><span class="code">7.33</span> <span>Sine and cosine rules</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-4"><span class="code">7.34</span> <span>sin θ and cos θ</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-5"><span class="code">7.35</span> <span>tan θ</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-6"><span class="code">7.36</span> <span>Sectors and arcs</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-3-outcome-7"><span class="code">7.37</span> <span>Ratios in surd form</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-8" aria-label="2.38 Trigonometry in 3D · Higher Level"><span class="code">2.38</span> <span>Trigonometry in 3D</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-9" aria-label="2.39 Trig graphs · Higher Level"><span class="code">2.39</span> <span>Trig graphs</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-10" aria-label="2.310 Transformed sin and cos · Higher Level"><span class="code">2.310</span> <span>Transformed sin and cos</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-11" aria-label="2.311 Solving trig equations · Higher Level"><span class="code">2.311</span> <span>Solving trig equations</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-12" aria-label="2.312 Radians · Higher Level"><span class="code">2.312</span> <span>Radians</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-13" aria-label="2.313 Derive formulae 1–7, 9 · Higher Level"><span class="code">2.313</span> <span>Derive formulae 1–7, 9</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-14" aria-label="2.314 Apply formulae 1–24 · Higher Level"><span class="code">2.314</span> <span>Apply formulae 1–24</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-8" aria-label="7.38 Trigonometry in 3D · Higher Level"><span class="code">7.38</span> <span>Trigonometry in 3D</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-9" aria-label="7.39 Trig graphs · Higher Level"><span class="code">7.39</span> <span>Trig graphs</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-10" aria-label="7.310 Transformed sin and cos · Higher Level"><span class="code">7.310</span> <span>Transformed sin and cos</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-11" aria-label="7.311 Solving trig equations · Higher Level"><span class="code">7.311</span> <span>Solving trig equations</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-12" aria-label="7.312 Radians · Higher Level"><span class="code">7.312</span> <span>Radians</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-13" aria-label="7.313 Derive formulae 1–7, 9 · Higher Level"><span class="code">7.313</span> <span>Derive formulae 1–7, 9</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-2-3-outcome-14" aria-label="7.314 Apply formulae 1–24 · Higher Level"><span class="code">7.314</span> <span>Apply formulae 1–24</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-2-4"><span class="code">2.4</span> <span>Enlargements</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 2.4 Enlargements" title="Learning outcomes in 2.4 Enlargements"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-4-outcome-1"><span class="code">2.41</span> <span>Scale factor and area</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-2-4-outcome-2"><span class="code">2.42</span> <span>Enlargement problems</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-2-4"><span class="code">7.4</span> <span>Enlargements</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 7.4 Enlargements" title="Learning outcomes in 7.4 Enlargements"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-4-outcome-1"><span class="code">7.41</span> <span>Scale factor and area</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-2-4-outcome-2"><span class="code">7.42</span> <span>Enlargement problems</span></a></li>
         </ul></details></li>
     </ul></details></li>
-  <li class="index-branch"><a class="index-link branch-link index-numbered" href="#number"><span class="nav-number">3</span> <span>Number</span></a>
-    <details class="index-group" open><summary aria-label="Topics in 3 Number" title="Topics in 3 Number"></summary><ul class="index-list" role="list">
+  <li class="index-branch"><a class="index-link branch-link index-numbered" href="#number"><span class="nav-number">8</span> <span>Number</span></a>
+    <details class="index-group" open><summary aria-label="Topics in 8 Number" title="Topics in 8 Number"></summary><ul class="index-list" role="list">
       <li class="index-branch"><a class="index-link branch-link" href="#number-common"><span>Shared skills</span></a>
         <details class="index-group"><summary aria-label="Shared skills in Number" title="Shared skills in Number"></summary><ul class="index-list" role="list">
           <li><a class="index-link outcome-link" href="#number-common-outcome-1"><span>Patterns and conjectures</span></a></li>
@@ -369,67 +369,67 @@
           <li><a class="index-link outcome-link" href="#number-common-outcome-6"><span>Mathematical formulation</span></a></li>
           <li><a class="index-link outcome-link" href="#number-common-outcome-7"><span>Modelling</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-3-1"><span class="code">3.1</span> <span>Number systems</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 3.1 Number systems" title="Learning outcomes in 3.1 Number systems"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-1"><span class="code">3.11</span> <span>ℝ ≠ ℚ</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-2"><span class="code">3.12</span> <span>Irrational numbers</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-3"><span class="code">3.13</span> <span>Arithmetic in ℕ, ℤ, ℚ, ℝ</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-4"><span class="code">3.14</span> <span>Complex arithmetic</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-5"><span class="code">3.15</span> <span>Argand diagrams</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-6"><span class="code">3.16</span> <span>Modulus and conjugate</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-7"><span class="code">3.17</span> <span>Decimals and fractions</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-8"><span class="code">3.18</span> <span>Factors, multiples, primes</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-9"><span class="code">3.19</span> <span>Prime factorisation</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-10"><span class="code">3.110</span> <span>Order of operations</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-11"><span class="code">3.111</span> <span>Scientific notation</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-3-1"><span class="code">8.1</span> <span>Number systems</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 8.1 Number systems" title="Learning outcomes in 8.1 Number systems"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-1"><span class="code">8.11</span> <span>ℝ ≠ ℚ</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-2"><span class="code">8.12</span> <span>Irrational numbers</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-3"><span class="code">8.13</span> <span>Arithmetic in ℕ, ℤ, ℚ, ℝ</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-4"><span class="code">8.14</span> <span>Complex arithmetic</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-5"><span class="code">8.15</span> <span>Argand diagrams</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-6"><span class="code">8.16</span> <span>Modulus and conjugate</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-7"><span class="code">8.17</span> <span>Decimals and fractions</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-8"><span class="code">8.18</span> <span>Factors, multiples, primes</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-9"><span class="code">8.19</span> <span>Prime factorisation</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-10"><span class="code">8.110</span> <span>Order of operations</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-outcome-11"><span class="code">8.111</span> <span>Scientific notation</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-12" aria-label="3.112 Constructing √2 and √3 · Higher Level"><span class="code">3.112</span> <span>Constructing √2 and √3</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-13" aria-label="3.113 Proving √2 irrational · Higher Level"><span class="code">3.113</span> <span>Proving √2 irrational</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-14" aria-label="3.114 Conjugate rules · Higher Level"><span class="code">3.114</span> <span>Conjugate rules</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-15" aria-label="3.115 Justifying pattern formulae · Higher Level"><span class="code">3.115</span> <span>Justifying pattern formulae</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-16" aria-label="3.116 Geometric sequences and series · Higher Level"><span class="code">3.116</span> <span>Geometric sequences and series</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-17" aria-label="3.117 Proof by induction · Higher Level"><span class="code">3.117</span> <span>Proof by induction</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-18" aria-label="3.118 Laws of limits · Higher Level"><span class="code">3.118</span> <span>Laws of limits</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-19" aria-label="3.119 Limits by inspection · Higher Level"><span class="code">3.119</span> <span>Limits by inspection</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-20" aria-label="3.120 Geometric series applications · Higher Level"><span class="code">3.120</span> <span>Geometric series applications</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-21" aria-label="3.121 Deriving S∞ · Higher Level"><span class="code">3.121</span> <span>Deriving S∞</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-12" aria-label="8.112 Constructing √2 and √3 · Higher Level"><span class="code">8.112</span> <span>Constructing √2 and √3</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-13" aria-label="8.113 Proving √2 irrational · Higher Level"><span class="code">8.113</span> <span>Proving √2 irrational</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-14" aria-label="8.114 Conjugate rules · Higher Level"><span class="code">8.114</span> <span>Conjugate rules</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-15" aria-label="8.115 Justifying pattern formulae · Higher Level"><span class="code">8.115</span> <span>Justifying pattern formulae</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-16" aria-label="8.116 Geometric sequences and series · Higher Level"><span class="code">8.116</span> <span>Geometric sequences and series</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-17" aria-label="8.117 Proof by induction · Higher Level"><span class="code">8.117</span> <span>Proof by induction</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-18" aria-label="8.118 Laws of limits · Higher Level"><span class="code">8.118</span> <span>Laws of limits</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-19" aria-label="8.119 Limits by inspection · Higher Level"><span class="code">8.119</span> <span>Limits by inspection</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-20" aria-label="8.120 Geometric series applications · Higher Level"><span class="code">8.120</span> <span>Geometric series applications</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-1-outcome-21" aria-label="8.121 Deriving S∞ · Higher Level"><span class="code">8.121</span> <span>Deriving S∞</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-3-1-continued"><span class="code">3.1</span> <span>Sequences and series</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 3.1 Sequences and series" title="Learning outcomes in 3.1 Sequences and series"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-1"><span class="code">3.122</span> <span>Generating sequences</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-2"><span class="code">3.123</span> <span>Spotting patterns</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-3"><span class="code">3.124</span> <span>Extending sequences</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-4"><span class="code">3.125</span> <span>Algebraic rules for patterns</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-5"><span class="code">3.126</span> <span>Types of sequence</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-6"><span class="code">3.127</span> <span>Arithmetic series</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-3-1-continued"><span class="code">8.1</span> <span>Sequences and series</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 8.1 Sequences and series" title="Learning outcomes in 8.1 Sequences and series"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-1"><span class="code">8.122</span> <span>Generating sequences</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-2"><span class="code">8.123</span> <span>Spotting patterns</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-3"><span class="code">8.124</span> <span>Extending sequences</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-4"><span class="code">8.125</span> <span>Algebraic rules for patterns</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-5"><span class="code">8.126</span> <span>Types of sequence</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-1-continued-outcome-6"><span class="code">8.127</span> <span>Arithmetic series</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-3-2"><span class="code">3.2</span> <span>Indices</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 3.2 Indices" title="Learning outcomes in 3.2 Indices"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-2-outcome-1"><span class="code">3.21</span> <span>Laws of indices</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-3-2"><span class="code">8.2</span> <span>Indices</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 8.2 Indices" title="Learning outcomes in 8.2 Indices"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-2-outcome-1"><span class="code">8.21</span> <span>Laws of indices</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-2-outcome-2" aria-label="3.22 Laws of logarithms · Higher Level"><span class="code">3.22</span> <span>Laws of logarithms</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-2-outcome-2" aria-label="8.22 Laws of logarithms · Higher Level"><span class="code">8.22</span> <span>Laws of logarithms</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-3-3"><span class="code">3.3</span> <span>Arithmetic</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 3.3 Arithmetic" title="Learning outcomes in 3.3 Arithmetic"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-1"><span class="code">3.31</span> <span>Checking and rounding</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-2"><span class="code">3.32</span> <span>Accumulated error</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-3"><span class="code">3.33</span> <span>Error and tolerance</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-4"><span class="code">3.34</span> <span>Average rate of change</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-5"><span class="code">3.35</span> <span>Finance, costs and units</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-6"><span class="code">3.36</span> <span>Estimating measurements</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-3-3"><span class="code">8.3</span> <span>Arithmetic</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 8.3 Arithmetic" title="Learning outcomes in 8.3 Arithmetic"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-1"><span class="code">8.31</span> <span>Checking and rounding</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-2"><span class="code">8.32</span> <span>Accumulated error</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-3"><span class="code">8.33</span> <span>Error and tolerance</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-4"><span class="code">8.34</span> <span>Average rate of change</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-5"><span class="code">8.35</span> <span>Finance, costs and units</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-3-outcome-6"><span class="code">8.36</span> <span>Estimating measurements</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-3-outcome-7" aria-label="3.37 Present value · Higher Level"><span class="code">3.37</span> <span>Present value</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-3-3-outcome-7" aria-label="8.37 Present value · Higher Level"><span class="code">8.37</span> <span>Present value</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-3-4"><span class="code">3.4</span> <span>Length, area and volume</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 3.4 Length, area and volume" title="Learning outcomes in 3.4 Length, area and volume"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-4-outcome-1"><span class="code">3.41</span> <span>Nets of solids</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-4-outcome-2"><span class="code">3.42</span> <span>Perimeter and area</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-4-outcome-3"><span class="code">3.43</span> <span>Surface area and volume</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-3-4-outcome-4"><span class="code">3.44</span> <span>Trapezoidal rule</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-3-4"><span class="code">8.4</span> <span>Length, area and volume</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 8.4 Length, area and volume" title="Learning outcomes in 8.4 Length, area and volume"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-4-outcome-1"><span class="code">8.41</span> <span>Nets of solids</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-4-outcome-2"><span class="code">8.42</span> <span>Perimeter and area</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-4-outcome-3"><span class="code">8.43</span> <span>Surface area and volume</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-3-4-outcome-4"><span class="code">8.44</span> <span>Trapezoidal rule</span></a></li>
         </ul></details></li>
     </ul></details></li>
-  <li class="index-branch"><a class="index-link branch-link index-numbered" href="#algebra"><span class="nav-number">4</span> <span>Algebra</span></a>
-    <details class="index-group" open><summary aria-label="Topics in 4 Algebra" title="Topics in 4 Algebra"></summary><ul class="index-list" role="list">
+  <li class="index-branch"><a class="index-link branch-link index-numbered" href="#algebra"><span class="nav-number">9</span> <span>Algebra</span></a>
+    <details class="index-group" open><summary aria-label="Topics in 9 Algebra" title="Topics in 9 Algebra"></summary><ul class="index-list" role="list">
       <li class="index-branch"><a class="index-link branch-link" href="#algebra-common"><span>Shared skills</span></a>
         <details class="index-group"><summary aria-label="Shared skills in Algebra" title="Shared skills in Algebra"></summary><ul class="index-list" role="list">
           <li><a class="index-link outcome-link" href="#algebra-common-outcome-1"><span>Patterns and conjectures</span></a></li>
@@ -440,47 +440,47 @@
           <li><a class="index-link outcome-link" href="#algebra-common-outcome-6"><span>Mathematical formulation</span></a></li>
           <li><a class="index-link outcome-link" href="#algebra-common-outcome-7"><span>Modelling</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-4-1"><span class="code">4.1</span> <span>Expressions</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 4.1 Expressions" title="Learning outcomes in 4.1 Expressions"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-1"><span class="code">4.11</span> <span>Evaluate expressions</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-2"><span class="code">4.12</span> <span>Expand and regroup</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-3"><span class="code">4.13</span> <span>Factorise quadratics</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-4"><span class="code">4.14</span> <span>Add and subtract</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-5"><span class="code">4.15</span> <span>Simplify using brackets</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-6"><span class="code">4.16</span> <span>Rearrange formulae</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-4-1"><span class="code">9.1</span> <span>Expressions</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 9.1 Expressions" title="Learning outcomes in 9.1 Expressions"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-1"><span class="code">9.11</span> <span>Evaluate expressions</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-2"><span class="code">9.12</span> <span>Expand and regroup</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-3"><span class="code">9.13</span> <span>Factorise quadratics</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-4"><span class="code">9.14</span> <span>Add and subtract</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-5"><span class="code">9.15</span> <span>Simplify using brackets</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-4-1-outcome-6"><span class="code">9.16</span> <span>Rearrange formulae</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-1-outcome-7" aria-label="4.17 Polynomials and fractions · Higher Level"><span class="code">4.17</span> <span>Polynomials and fractions</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-1-outcome-8" aria-label="4.18 Binomial theorem · Higher Level"><span class="code">4.18</span> <span>Binomial theorem</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-1-outcome-7" aria-label="9.17 Polynomials and fractions · Higher Level"><span class="code">9.17</span> <span>Polynomials and fractions</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-1-outcome-8" aria-label="9.18 Binomial theorem · Higher Level"><span class="code">9.18</span> <span>Binomial theorem</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-4-2"><span class="code">4.2</span> <span>Solving equations</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 4.2 Solving equations" title="Learning outcomes in 4.2 Solving equations"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-4-2-outcome-1"><span class="code">4.21</span> <span>One unknown</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-4-2-outcome-2"><span class="code">4.22</span> <span>Simultaneous equations</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-4-2-outcome-3"><span class="code">4.23</span> <span>Quadratics from roots</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-4-2"><span class="code">9.2</span> <span>Solving equations</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 9.2 Solving equations" title="Learning outcomes in 9.2 Solving equations"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-4-2-outcome-1"><span class="code">9.21</span> <span>One unknown</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-4-2-outcome-2"><span class="code">9.22</span> <span>Simultaneous equations</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-4-2-outcome-3"><span class="code">9.23</span> <span>Quadratics from roots</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-2-outcome-4" aria-label="4.24 Algebraic fractions · Higher Level"><span class="code">4.24</span> <span>Algebraic fractions</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-2-outcome-5" aria-label="4.25 Factor theorem · Higher Level"><span class="code">4.25</span> <span>Factor theorem</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-2-outcome-6" aria-label="4.26 Cubics and systems · Higher Level"><span class="code">4.26</span> <span>Cubics and systems</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-2-outcome-4" aria-label="9.24 Algebraic fractions · Higher Level"><span class="code">9.24</span> <span>Algebraic fractions</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-2-outcome-5" aria-label="9.25 Factor theorem · Higher Level"><span class="code">9.25</span> <span>Factor theorem</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-2-outcome-6" aria-label="9.26 Cubics and systems · Higher Level"><span class="code">9.26</span> <span>Cubics and systems</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-4-3"><span class="code">4.3</span> <span>Inequalities</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 4.3 Inequalities" title="Learning outcomes in 4.3 Inequalities"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-4-3-outcome-1"><span class="code">4.31</span> <span>Linear inequalities</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-4-3"><span class="code">9.3</span> <span>Inequalities</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 9.3 Inequalities" title="Learning outcomes in 9.3 Inequalities"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-4-3-outcome-1"><span class="code">9.31</span> <span>Linear inequalities</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-3-outcome-2" aria-label="4.32 Modulus |x| · Higher Level"><span class="code">4.32</span> <span>Modulus |x|</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-3-outcome-3" aria-label="4.33 Quadratic, rational, |x| · Higher Level"><span class="code">4.33</span> <span>Quadratic, rational, |x|</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-3-outcome-2" aria-label="9.32 Modulus |x| · Higher Level"><span class="code">9.32</span> <span>Modulus |x|</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-3-outcome-3" aria-label="9.33 Quadratic, rational, |x| · Higher Level"><span class="code">9.33</span> <span>Quadratic, rational, |x|</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered higher" href="#section-4-4"><span class="code">4.4</span> <span>Complex numbers</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 4.4 Complex numbers" title="Learning outcomes in 4.4 Complex numbers"></summary><ul class="index-list" role="list">
+      <li class="index-branch"><a class="index-link branch-link index-numbered higher" href="#section-4-4"><span class="code">9.4</span> <span>Complex numbers</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 9.4 Complex numbers" title="Learning outcomes in 9.4 Complex numbers"></summary><ul class="index-list" role="list">
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-4-outcome-1" aria-label="4.41 Conjugate root theorem · Higher Level"><span class="code">4.41</span> <span>Conjugate root theorem</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-4-outcome-2" aria-label="4.42 Polar form and zⁿ = a · Higher Level"><span class="code">4.42</span> <span>Polar form and zⁿ = a</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-4-outcome-3" aria-label="4.43 De Moivre’s theorem · Higher Level"><span class="code">4.43</span> <span>De Moivre’s theorem</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-4-outcome-4" aria-label="4.44 Proof by induction · Higher Level"><span class="code">4.44</span> <span>Proof by induction</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-4-outcome-5" aria-label="4.45 Roots of unity, identities · Higher Level"><span class="code">4.45</span> <span>Roots of unity, identities</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-4-outcome-1" aria-label="9.41 Conjugate root theorem · Higher Level"><span class="code">9.41</span> <span>Conjugate root theorem</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-4-outcome-2" aria-label="9.42 Polar form and zⁿ = a · Higher Level"><span class="code">9.42</span> <span>Polar form and zⁿ = a</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-4-outcome-3" aria-label="9.43 De Moivre’s theorem · Higher Level"><span class="code">9.43</span> <span>De Moivre’s theorem</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-4-outcome-4" aria-label="9.44 Proof by induction · Higher Level"><span class="code">9.44</span> <span>Proof by induction</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-4-4-outcome-5" aria-label="9.45 Roots of unity, identities · Higher Level"><span class="code">9.45</span> <span>Roots of unity, identities</span></a></li>
         </ul></details></li>
     </ul></details></li>
-  <li class="index-branch"><a class="index-link branch-link index-numbered" href="#functions"><span class="nav-number">5</span> <span>Functions</span></a>
-    <details class="index-group" open><summary aria-label="Topics in 5 Functions" title="Topics in 5 Functions"></summary><ul class="index-list" role="list">
+  <li class="index-branch"><a class="index-link branch-link index-numbered" href="#functions"><span class="nav-number">10</span> <span>Functions</span></a>
+    <details class="index-group" open><summary aria-label="Topics in 10 Functions" title="Topics in 10 Functions"></summary><ul class="index-list" role="list">
       <li class="index-branch"><a class="index-link branch-link" href="#functions-common"><span>Shared skills</span></a>
         <details class="index-group"><summary aria-label="Shared skills in Functions" title="Shared skills in Functions"></summary><ul class="index-list" role="list">
           <li><a class="index-link outcome-link" href="#functions-common-outcome-1"><span>Patterns and conjectures</span></a></li>
@@ -491,45 +491,45 @@
           <li><a class="index-link outcome-link" href="#functions-common-outcome-6"><span>Mathematical formulation</span></a></li>
           <li><a class="index-link outcome-link" href="#functions-common-outcome-7"><span>Modelling</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-5-1"><span class="code">5.1</span> <span>Functions</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 5.1 Functions" title="Learning outcomes in 5.1 Functions"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-1"><span class="code">5.11</span> <span>One output per input</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-2"><span class="code">5.12</span> <span>Composite functions</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-3"><span class="code">5.13</span> <span>Polynomial and a·bˣ graphs</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-4"><span class="code">5.14</span> <span>Comparing f(x) and g(x)</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-5"><span class="code">5.15</span> <span>Graphical solutions</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-6"><span class="code">5.16</span> <span>Limits</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-5-1"><span class="code">10.1</span> <span>Functions</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 10.1 Functions" title="Learning outcomes in 10.1 Functions"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-1"><span class="code">10.11</span> <span>One output per input</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-2"><span class="code">10.12</span> <span>Composite functions</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-3"><span class="code">10.13</span> <span>Polynomial and a·bˣ graphs</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-4"><span class="code">10.14</span> <span>Comparing f(x) and g(x)</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-5"><span class="code">10.15</span> <span>Graphical solutions</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-5-1-outcome-6"><span class="code">10.16</span> <span>Limits</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-7" aria-label="5.17 Onto, one-to-one, bijective · Higher Level"><span class="code">5.17</span> <span>Onto, one-to-one, bijective</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-8" aria-label="5.18 Inverse functions · Higher Level"><span class="code">5.18</span> <span>Inverse functions</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-9" aria-label="5.19 Sketching the inverse · Higher Level"><span class="code">5.19</span> <span>Sketching the inverse</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-10" aria-label="5.110 Completing the square · Higher Level"><span class="code">5.110</span> <span>Completing the square</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-11" aria-label="5.111 Roots and turning points · Higher Level"><span class="code">5.111</span> <span>Roots and turning points</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-12" aria-label="5.112 Log, exp and trig graphs · Higher Level"><span class="code">5.112</span> <span>Log, exp and trig graphs</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-13" aria-label="5.113 Intersections f(x) = g(x) · Higher Level"><span class="code">5.113</span> <span>Intersections f(x) = g(x)</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-14" aria-label="5.114 Limits and continuity · Higher Level"><span class="code">5.114</span> <span>Limits and continuity</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-7" aria-label="10.17 Onto, one-to-one, bijective · Higher Level"><span class="code">10.17</span> <span>Onto, one-to-one, bijective</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-8" aria-label="10.18 Inverse functions · Higher Level"><span class="code">10.18</span> <span>Inverse functions</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-9" aria-label="10.19 Sketching the inverse · Higher Level"><span class="code">10.19</span> <span>Sketching the inverse</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-10" aria-label="10.110 Completing the square · Higher Level"><span class="code">10.110</span> <span>Completing the square</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-11" aria-label="10.111 Roots and turning points · Higher Level"><span class="code">10.111</span> <span>Roots and turning points</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-12" aria-label="10.112 Log, exp and trig graphs · Higher Level"><span class="code">10.112</span> <span>Log, exp and trig graphs</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-13" aria-label="10.113 Intersections f(x) = g(x) · Higher Level"><span class="code">10.113</span> <span>Intersections f(x) = g(x)</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-1-outcome-14" aria-label="10.114 Limits and continuity · Higher Level"><span class="code">10.114</span> <span>Limits and continuity</span></a></li>
         </ul></details></li>
-      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-5-2"><span class="code">5.2</span> <span>Calculus</span></a>
-        <details class="index-group"><summary aria-label="Learning outcomes in 5.2 Calculus" title="Learning outcomes in 5.2 Calculus"></summary><ul class="index-list" role="list">
-          <li><a class="index-link outcome-link index-numbered" href="#section-5-2-outcome-1"><span class="code">5.21</span> <span>First and second derivatives</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-5-2-outcome-2"><span class="code">5.22</span> <span>Slopes and tangents</span></a></li>
-          <li><a class="index-link outcome-link index-numbered" href="#section-5-2-outcome-3"><span class="code">5.23</span> <span>Rates, extrema, graphs</span></a></li>
+      <li class="index-branch"><a class="index-link branch-link index-numbered" href="#section-5-2"><span class="code">10.2</span> <span>Calculus</span></a>
+        <details class="index-group"><summary aria-label="Learning outcomes in 10.2 Calculus" title="Learning outcomes in 10.2 Calculus"></summary><ul class="index-list" role="list">
+          <li><a class="index-link outcome-link index-numbered" href="#section-5-2-outcome-1"><span class="code">10.21</span> <span>First and second derivatives</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-5-2-outcome-2"><span class="code">10.22</span> <span>Slopes and tangents</span></a></li>
+          <li><a class="index-link outcome-link index-numbered" href="#section-5-2-outcome-3"><span class="code">10.23</span> <span>Rates, extrema, graphs</span></a></li>
           <li class="level-break">Higher Level</li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-4" aria-label="5.24 First principles · Higher Level"><span class="code">5.24</span> <span>First principles</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-5" aria-label="5.25 Standard derivatives · Higher Level"><span class="code">5.25</span> <span>Standard derivatives</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-6" aria-label="5.26 Product, quotient, chain · Higher Level"><span class="code">5.26</span> <span>Product, quotient, chain</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-7" aria-label="5.27 Differentiation problems · Higher Level"><span class="code">5.27</span> <span>Differentiation problems</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-8" aria-label="5.28 Tangents to circles · Higher Level"><span class="code">5.28</span> <span>Tangents to circles</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-9" aria-label="5.29 Antiderivatives · Higher Level"><span class="code">5.29</span> <span>Antiderivatives</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-10" aria-label="5.210 Average value · Higher Level"><span class="code">5.210</span> <span>Average value</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-11" aria-label="5.211 Standard integrals · Higher Level"><span class="code">5.211</span> <span>Standard integrals</span></a></li>
-          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-12" aria-label="5.212 Areas bounded by curves · Higher Level"><span class="code">5.212</span> <span>Areas bounded by curves</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-4" aria-label="10.24 First principles · Higher Level"><span class="code">10.24</span> <span>First principles</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-5" aria-label="10.25 Standard derivatives · Higher Level"><span class="code">10.25</span> <span>Standard derivatives</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-6" aria-label="10.26 Product, quotient, chain · Higher Level"><span class="code">10.26</span> <span>Product, quotient, chain</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-7" aria-label="10.27 Differentiation problems · Higher Level"><span class="code">10.27</span> <span>Differentiation problems</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-8" aria-label="10.28 Tangents to circles · Higher Level"><span class="code">10.28</span> <span>Tangents to circles</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-9" aria-label="10.29 Antiderivatives · Higher Level"><span class="code">10.29</span> <span>Antiderivatives</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-10" aria-label="10.210 Average value · Higher Level"><span class="code">10.210</span> <span>Average value</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-11" aria-label="10.211 Standard integrals · Higher Level"><span class="code">10.211</span> <span>Standard integrals</span></a></li>
+          <li><a class="index-link outcome-link index-numbered higher" href="#section-5-2-outcome-12" aria-label="10.212 Areas bounded by curves · Higher Level"><span class="code">10.212</span> <span>Areas bounded by curves</span></a></li>
         </ul></details></li>
     </ul></details></li>
 </ol>
       </details>
     </nav>
-    <main id="outcomes" tabindex="-1"><section class="strand" id="statistics-and-probability" aria-labelledby="strand-1-title" tabindex="-1"><h2 id="strand-1-title"><span class="strand-label">Strand 1:</span> Statistics and Probability</h2><p><a href="/apps/lc_statistics_probability/#1.11" target="_blank" rel="noopener">Statistics and Probability apps · Concept builder, practice and past papers ↗</a></p><details class="common" id="statistics-and-probability-common" tabindex="-1"><summary>At each syllabus level students should be able to</summary>
+    <main id="outcomes" tabindex="-1"><section class="strand" id="statistics-and-probability" aria-labelledby="strand-1-title" tabindex="-1"><h2 id="strand-1-title"><span class="strand-label" title="Leaving Certificate syllabus strand 1">Strand 6:</span> Statistics and Probability</h2><p><a href="/apps/lc_statistics_probability/#1.11" target="_blank" rel="noopener">Statistics and Probability apps · Concept builder, practice and past papers ↗</a></p><details class="common" id="statistics-and-probability-common" tabindex="-1"><summary>At each syllabus level students should be able to</summary>
 <ul class="subitems">
   <li id="statistics-and-probability-common-outcome-1" tabindex="-1">explore patterns and formulate conjectures</li>
   <li id="statistics-and-probability-common-outcome-2" tabindex="-1">explain findings</li>
@@ -541,7 +541,7 @@
 </ul></details><p class="column-heading">Students should be able to</p><section class="topic" id="section-1-1" data-source-page="17" tabindex="-1">
           <span class="anchor" id="counting-arrangements" aria-hidden="true"></span>
           
-          <h3 id="SP1"><span class="code">1.1</span> <span>Counting</span></h3>
+          <h3 id="SP1"><span class="code" title="Leaving Certificate syllabus section 1.1">6.1</span> <span>Counting</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-1-1-outcome-1" tabindex="-1">count the arrangements of n distinct objects (<i>n</i>!)
   </li>
@@ -553,7 +553,7 @@
 <li id="section-1-1-outcome-4" tabindex="-1">compute binomial coefficients</li></ul>
 </section>
 <section class="topic" id="section-1-2" data-source-page="17" tabindex="-1">
-          <h3 id="SP2"><span class="code">1.2</span> <span>Concepts of probability</span></h3>
+          <h3 id="SP2"><span class="code" title="Leaving Certificate syllabus section 1.2">6.2</span> <span>Concepts of probability</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-1-2-outcome-1" tabindex="-1">use set theory to discuss experiments, outcomes, sample spaces
   </li>
@@ -574,7 +574,7 @@
 <li id="section-1-2-outcome-11" tabindex="-1">examine the implications of P(A | B) ≠ P (B | A) in context</li></ul>
 </section>
 <section class="topic" id="section-1-3" data-source-page="17" tabindex="-1">
-          <h3 id="SP3"><span class="code">1.3</span> <span>Outcomes of random processes</span></h3>
+          <h3 id="SP3"><span class="code" title="Leaving Certificate syllabus section 1.3">6.3</span> <span>Outcomes of random processes</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-1-3-outcome-1" tabindex="-1">find the probability that two independent events both occur
   </li>
@@ -593,7 +593,7 @@
 <li id="section-1-3-outcome-8" tabindex="-1">solve problems involving reading probabilities from the normal distribution tables</li></ul>
 </section>
 <section class="topic" id="section-1-4" data-source-page="17" tabindex="-1">
-          <h3 id="SP4"><span class="code">1.4</span> <span>Statistical reasoning with an aim to becoming a statistically aware consumer</span></h3>
+          <h3 id="SP4"><span class="code" title="Leaving Certificate syllabus section 1.4">6.4</span> <span>Statistical reasoning with an aim to becoming a statistically aware consumer</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-1-4-outcome-1" tabindex="-1">discuss populations and samples
   </li>
@@ -605,7 +605,7 @@
 
 </section>
 <section class="topic" id="section-1-5" data-source-page="19" tabindex="-1">
-          <h3 id="SP5"><span class="code">1.5</span> <span>Finding, collecting and organising data</span></h3>
+          <h3 id="SP5"><span class="code" title="Leaving Certificate syllabus section 1.5">6.5</span> <span>Finding, collecting and organising data</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-1-5-outcome-1" tabindex="-1">select a sample (Simple Random Sample)
   </li>
@@ -623,7 +623,7 @@
 <li id="section-1-5-outcome-8" tabindex="-1">design a plan and collect data on the basis of above knowledge</li></ul>
 </section>
 <section class="topic" id="section-1-6" data-source-page="19" tabindex="-1">
-          <h3 id="SP6"><span class="code">1.6</span> <span>Representing data graphically and numerically</span></h3>
+          <h3 id="SP6"><span class="code" title="Leaving Certificate syllabus section 1.6">6.6</span> <span>Representing data graphically and numerically</span></h3>
 <h4 id="section-1-6-graphical" tabindex="-1">Graphical</h4>
 <ul class="outcome-list" data-level="shared">
   <li id="section-1-6-outcome-1" tabindex="-1">describe the sample (both univariate and bivariate data) by selecting appropriate graphical or numerical methods
@@ -666,7 +666,7 @@
 <li id="section-1-6-outcome-18" tabindex="-1">use percentiles to assign relative standing</li></ul>
 </section>
 <section class="topic" id="section-1-7" data-source-page="21" tabindex="-1">
-          <h3 id="SP7"><span class="code">1.7</span> <span>Analysing, interpreting and drawing inferences from data</span></h3>
+          <h3 id="SP7"><span class="code" title="Leaving Certificate syllabus section 1.7">6.7</span> <span>Analysing, interpreting and drawing inferences from data</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-1-7-outcome-1" tabindex="-1">recognise how sampling variability influences the use of sample information to make statements about the population
   </li>
@@ -693,7 +693,7 @@
 <li id="section-1-7-outcome-12" tabindex="-1">perform univariate large sample tests of the population mean (two-tailed z-test only)</li>
 <li id="section-1-7-outcome-13" tabindex="-1">use and interpret p-values</li></ul>
 </section></section>
-<section class="strand" id="geometry-and-trigonometry" aria-labelledby="strand-2-title" tabindex="-1"><h2 id="strand-2-title"><span class="strand-label">Strand 2:</span> Geometry and Trigonometry</h2><details class="common" id="geometry-and-trigonometry-common" tabindex="-1"><summary>At each syllabus level students should be able to</summary>
+<section class="strand" id="geometry-and-trigonometry" aria-labelledby="strand-2-title" tabindex="-1"><h2 id="strand-2-title"><span class="strand-label" title="Leaving Certificate syllabus strand 2">Strand 7:</span> Geometry and Trigonometry</h2><details class="common" id="geometry-and-trigonometry-common" tabindex="-1"><summary>At each syllabus level students should be able to</summary>
 <ul class="subitems">
   <li id="geometry-and-trigonometry-common-outcome-1" tabindex="-1">explore patterns and formulate conjectures</li>
   <li id="geometry-and-trigonometry-common-outcome-2" tabindex="-1">explain findings</li>
@@ -703,7 +703,7 @@
   <li id="geometry-and-trigonometry-common-outcome-6" tabindex="-1">analyse information presented verbally and translate it into mathematical form</li>
   <li id="geometry-and-trigonometry-common-outcome-7" tabindex="-1">devise, select and use appropriate mathematical models, formulae or techniques to process information and to draw relevant conclusions.</li>
 </ul></details><p class="column-heading">Students should be able to</p><section class="topic" id="section-2-1" data-source-page="25" tabindex="-1">
-          <h3 id="GT1"><span class="code">2.1</span> <span>Synthetic geometry</span></h3>
+          <h3 id="GT1"><span class="code" title="Leaving Certificate syllabus section 2.1">7.1</span> <span>Synthetic geometry</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-2-1-outcome-1" tabindex="-1">perform constructions <b>16-21</b> (see <i>Geometry for Post-primary School</i> <i>Mathematics</i>)
   </li>
@@ -718,7 +718,7 @@
 <li id="section-2-1-outcome-6" tabindex="-1">prove theorems 11,12,13, concerning ratios (see Geometry for Post-primary School Mathematics), which lay the proper foundation for the proof of the theorem of Pythagoras studied at junior cycle</li></ul>
 </section>
 <section class="topic" id="section-2-2" data-source-page="25" tabindex="-1">
-          <h3 id="GT2"><span class="code">2.2</span> <span>Co-ordinate geometry</span></h3>
+          <h3 id="GT2"><span class="code" title="Leaving Certificate syllabus section 2.2">7.2</span> <span>Co-ordinate geometry</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-2-2-outcome-1" tabindex="-1">use slopes to show that two lines are
 <ul class="subitems">
@@ -746,7 +746,7 @@
 <li id="section-2-2-outcome-10" tabindex="-1">solve problems involving a line and a circle</li></ul>
 </section>
 <section class="topic" id="section-2-3" data-source-page="25" tabindex="-1">
-          <h3 id="GT3"><span class="code">2.3</span> <span>Trigonometry</span></h3>
+          <h3 id="GT3"><span class="code" title="Leaving Certificate syllabus section 2.3">7.3</span> <span>Trigonometry</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-2-3-outcome-1" tabindex="-1">use of the theorem of Pythagoras to solve problems (2D only)
   </li>
@@ -773,7 +773,7 @@
 <li id="section-2-3-outcome-14" tabindex="-1">apply the trigonometric formulae 1-24 (see appendix)</li></ul>
 </section>
 <section class="topic" id="section-2-4" data-source-page="25" tabindex="-1">
-          <h3 id="GT4"><span class="code">2.4</span> <span>Transformation geometry, enlargements</span></h3>
+          <h3 id="GT4"><span class="code" title="Leaving Certificate syllabus section 2.4">7.4</span> <span>Transformation geometry, enlargements</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-2-4-outcome-1" tabindex="-1">investigate enlargements and their effect on area, paying attention to
 <ul class="subitems">
@@ -788,7 +788,7 @@
 </ul>
 
 </section></section>
-<section class="strand" id="number" aria-labelledby="strand-3-title" tabindex="-1"><h2 id="strand-3-title"><span class="strand-label">Strand 3:</span> Number</h2><details class="common" id="number-common" tabindex="-1"><summary>At each syllabus level students should be able to</summary>
+<section class="strand" id="number" aria-labelledby="strand-3-title" tabindex="-1"><h2 id="strand-3-title"><span class="strand-label" title="Leaving Certificate syllabus strand 3">Strand 8:</span> Number</h2><details class="common" id="number-common" tabindex="-1"><summary>At each syllabus level students should be able to</summary>
 <ul class="subitems">
   <li id="number-common-outcome-1" tabindex="-1">explore patterns and formulate conjectures</li>
   <li id="number-common-outcome-2" tabindex="-1">explain findings</li>
@@ -798,7 +798,7 @@
   <li id="number-common-outcome-6" tabindex="-1">analyse information presented verbally and translate it into mathematical form</li>
   <li id="number-common-outcome-7" tabindex="-1">devise, select and use appropriate mathematical models, formulae or techniques to process information and to draw relevant conclusions.</li>
 </ul></details><p class="column-heading">Students should be able to</p><section class="topic" id="section-3-1" data-source-page="29" tabindex="-1">
-          <h3 id="N1"><span class="code">3.1</span> <span>Number systems</span></h3>
+          <h3 id="N1"><span class="code" title="Leaving Certificate syllabus section 3.1">8.1</span> <span>Number systems</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-3-1-outcome-1" tabindex="-1">recognise irrational numbers and appreciate that <b>R </b>≠<b> Q</b>
   </li>
@@ -847,7 +847,7 @@
 <li id="section-3-1-outcome-21" tabindex="-1">derive the formula for the sum to infinity of geometric series by considering the limit of a sequence of partial sums</li></ul>
 </section>
 <section class="topic" id="section-3-1-continued" data-source-page="31" tabindex="-1">
-          <h3><span class="code">3.1</span> <span>Number systems (continued)</span></h3>
+          <h3><span class="code" title="Leaving Certificate syllabus section 3.1">8.1</span> <span>Number systems (continued)</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-3-1-continued-outcome-1" tabindex="-1">appreciate that processes can generate sequences of numbers or objects
   </li>
@@ -865,7 +865,7 @@
 
 </section>
 <section class="topic" id="section-3-2" data-source-page="31" tabindex="-1">
-          <h3 id="N2"><span class="code">3.2</span> <span>Indices</span></h3>
+          <h3 id="N2"><span class="code" title="Leaving Certificate syllabus section 3.2">8.2</span> <span>Indices</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-3-2-outcome-1" tabindex="-1">solve problems using the rules for indices (where <i>a, b</i> ∈ <b>R</b>; <i>p, q</i> ∈ <b>Q</b>; <i>a</i><sup><i>p</i></sup><i>, a</i><sup><i>q</i></sup> ∈ <b>Q</b>;<i> a, b </i>≠ <b>0</b>):
 <ul class="subitems">
@@ -894,7 +894,7 @@
 <ul class="outcome-list" data-level="hl"><li id="section-3-2-outcome-2" tabindex="-1">solve problems using the rules of logarithms<ul class="subitems"><li>log<sub>a</sub>(xy)=log<sub>a</sub> x +log<sub>a</sub> y</li><li>log<sub>a</sub>(<math><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac></math>)=log<sub>a</sub> x − log<sub>a</sub> y</li><li>log<sub>a</sub> x<sup>q</sup>=qlog<sub>a</sub> x</li><li>log<sub>a</sub> a=1 and log<sub>a</sub> 1=0</li><li>log<sub>a</sub> x=<math><mfrac><mrow><msub><mi>log</mi><mi>b</mi></msub><mi>x</mi></mrow><mrow><msub><mi>log</mi><mi>b</mi></msub><mi>a</mi></mrow></mfrac></math></li></ul></li></ul>
 </section>
 <section class="topic" id="section-3-3" data-source-page="33" tabindex="-1">
-          <h3 id="N3"><span class="code">3.3</span> <span>Arithmetic</span></h3>
+          <h3 id="N3"><span class="code" title="Leaving Certificate syllabus section 3.3">8.3</span> <span>Arithmetic</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-3-3-outcome-1" tabindex="-1">check a result by considering whether it is of the right order of magnitude and by working the problem backwards; round off a result
   </li>
@@ -923,7 +923,7 @@
 <ul class="outcome-list" data-level="hl"><li id="section-3-3-outcome-7" tabindex="-1">use present value when solving problems involving loan repayments and investments</li></ul>
 </section>
 <section class="topic" id="section-3-4" data-source-page="33" tabindex="-1">
-          <h3 id="N4"><span class="code">3.4</span> <span>Length, area and volume</span></h3>
+          <h3 id="N4"><span class="code" title="Leaving Certificate syllabus section 3.4">8.4</span> <span>Length, area and volume</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-3-4-outcome-1" tabindex="-1">investigate the nets of prisms, cylinders and cones
   </li>
@@ -936,7 +936,7 @@
 </ul>
 
 </section></section>
-<section class="strand" id="algebra" aria-labelledby="strand-4-title" tabindex="-1"><h2 id="strand-4-title"><span class="strand-label">Strand 4:</span> Algebra</h2><details class="common" id="algebra-common" tabindex="-1"><summary>At each syllabus level students should be able to</summary>
+<section class="strand" id="algebra" aria-labelledby="strand-4-title" tabindex="-1"><h2 id="strand-4-title"><span class="strand-label" title="Leaving Certificate syllabus strand 4">Strand 9:</span> Algebra</h2><details class="common" id="algebra-common" tabindex="-1"><summary>At each syllabus level students should be able to</summary>
 <ul class="subitems">
   <li id="algebra-common-outcome-1" tabindex="-1">explore patterns and formulate conjectures</li>
   <li id="algebra-common-outcome-2" tabindex="-1">explain findings</li>
@@ -946,7 +946,7 @@
   <li id="algebra-common-outcome-6" tabindex="-1">analyse information presented verbally and translate it into mathematical form</li>
   <li id="algebra-common-outcome-7" tabindex="-1">devise, select and use appropriate mathematical models, formulae or techniques to process information and to draw relevant conclusions.</li>
 </ul></details><p class="column-heading">Students should be able to</p><section class="topic" id="section-4-1" data-source-page="37" tabindex="-1">
-          <h3 id="AF1"><span class="code">4.1</span> <span>Expressions</span></h3>
+          <h3 id="AF1"><span class="code" title="Leaving Certificate syllabus section 4.1">9.1</span> <span>Expressions</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-4-1-outcome-1" tabindex="-1">evaluate expressions given the value of the variables
   </li>
@@ -984,7 +984,7 @@
 <li id="section-4-1-outcome-8" tabindex="-1">apply the binomial theorem</li></ul>
 </section>
 <section class="topic" id="section-4-2" data-source-page="39" tabindex="-1">
-          <h3 id="AF2"><span class="code">4.2</span> <span>Solving equations</span></h3>
+          <h3 id="AF2"><span class="code" title="Leaving Certificate syllabus section 4.2">9.2</span> <span>Solving equations</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-4-2-outcome-1" tabindex="-1">select and use suitable strategies (graphic, numeric, algebraic, mental) for finding solutions to equations of the form:
 <ul class="subitems">
@@ -1014,7 +1014,7 @@
 <li id="section-4-2-outcome-6" tabindex="-1">select and use suitable strategies (graphic, numeric, algebraic and mental) for finding solutions to<ul class="subitems"><li>cubic equations with at least one integer root</li><li>simultaneous linear equations with three unknowns</li><li>one linear equation and one equation of order 2 with two unknowns</li></ul> and interpret the results</li></ul>
 </section>
 <section class="topic" id="section-4-3" data-source-page="39" tabindex="-1">
-          <h3 id="AF3"><span class="code">4.3</span> <span>Inequalities</span></h3>
+          <h3 id="AF3"><span class="code" title="Leaving Certificate syllabus section 4.3">9.3</span> <span>Inequalities</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-4-3-outcome-1" tabindex="-1">select and use suitable strategies (graphic, numeric, algebraic, mental) for finding solutions to inequalities of the form:
 <ul class="subitems">
@@ -1030,8 +1030,8 @@
 <li id="section-4-3-outcome-3" tabindex="-1">select and use suitable strategies (graphic, numeric, algebraic, mental) for finding solutions to inequalities of the form:<ul class="subitems"><li>g(x) ≤ k, g(x) ≥ k;</li><li>g(x) &lt; k, g(x) &gt; k,<br>with g(x) = ax<sup>2</sup>+bx+c or g(x) = <math><mfrac><mrow><mtext>ax+b</mtext></mrow><mrow><mtext>cx+d</mtext></mrow></mfrac></math><br>and a, b, c, d, k ∈ Q, x ∈ R</li><li>| x – a | &lt; b, | x – a | &gt; b and combinations of these, with a, b, ∈ Q, x ∈ R</li></ul></li></ul>
 </section>
 <section class="topic" id="section-4-4" data-source-page="39" tabindex="-1">
-          <h3 id="AF4"><span class="code">4.4</span> <span>Complex Numbers</span></h3>
-<p>See strand 3, section 3.1</p>
+          <h3 id="AF4"><span class="code" title="Leaving Certificate syllabus section 4.4">9.4</span> <span>Complex Numbers</span></h3>
+<p>See <a href="#section-3-1">strand 8, section 8.1</a></p>
 <p class="level-break">Higher Level</p>
 <ul class="outcome-list" data-level="hl"><li id="section-4-4-outcome-1" tabindex="-1">use the Conjugate Root Theorem to find the roots of polynomials</li>
 <li id="section-4-4-outcome-2" tabindex="-1">work with complex numbers in rectangular and polar form to solve quadratic and other equations including those in the form z<sup>n</sup> = a, where n ∈ Z and z = r (Cos θ + iSin θ )</li>
@@ -1039,7 +1039,7 @@
 <li id="section-4-4-outcome-4" tabindex="-1">prove De Moivre’s Theorem by induction for n ∈ N</li>
 <li id="section-4-4-outcome-5" tabindex="-1">use applications such as n<sup>th</sup> roots of unity, n ∈ N, and identities such as Cos 3θ = 4 Cos<sup>3</sup> θ – 3 Cos θ</li></ul>
 </section></section>
-<section class="strand" id="functions" aria-labelledby="strand-5-title" tabindex="-1"><h2 id="strand-5-title"><span class="strand-label">Strand 5:</span> Functions</h2><details class="common" id="functions-common" tabindex="-1"><summary>At each syllabus level students should be able to</summary>
+<section class="strand" id="functions" aria-labelledby="strand-5-title" tabindex="-1"><h2 id="strand-5-title"><span class="strand-label" title="Leaving Certificate syllabus strand 5">Strand 10:</span> Functions</h2><details class="common" id="functions-common" tabindex="-1"><summary>At each syllabus level students should be able to</summary>
 <ul class="subitems">
   <li id="functions-common-outcome-1" tabindex="-1">explore patterns and formulate conjectures</li>
   <li id="functions-common-outcome-2" tabindex="-1">explain findings</li>
@@ -1049,7 +1049,7 @@
   <li id="functions-common-outcome-6" tabindex="-1">analyse information presented verbally and translate it into mathematical form</li>
   <li id="functions-common-outcome-7" tabindex="-1">devise, select and use appropriate mathematical models, formulae or techniques to process information and to draw relevant conclusions.</li>
 </ul></details><p class="column-heading">Students should be able to</p><section class="topic" id="section-5-1" data-source-page="43" tabindex="-1">
-          <h3 id="AF5"><span class="code">5.1</span> <span>Functions</span></h3>
+          <h3 id="AF5"><span class="code" title="Leaving Certificate syllabus section 5.1">10.1</span> <span>Functions</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-5-1-outcome-1" tabindex="-1">recognise that a function assigns a unique output to a given input
   </li>
@@ -1094,7 +1094,7 @@
 <li id="section-5-1-outcome-14" tabindex="-1">informally explore limits and continuity of functions</li></ul>
 </section>
 <section class="topic" id="section-5-2" data-source-page="43" tabindex="-1">
-          <h3 id="AF6"><span class="code">5.2</span> <span>Calculus</span></h3>
+          <h3 id="AF6"><span class="code" title="Leaving Certificate syllabus section 5.2">10.2</span> <span>Calculus</span></h3>
 <ul class="outcome-list" data-level="shared">
   <li id="section-5-2-outcome-1" tabindex="-1">find first and second derivatives of linear, quadratic and cubic functions by rule
   </li>
@@ -1124,6 +1124,7 @@
 </section></section></main>
   </div>
   <footer class="credit wrap">
+    <p>The Well Connected index continues from <a href="/learning-outcomes/?subject=jc-maths" target="_top">Junior Cycle strands 1–5</a>. Strands 6–10 correspond to strands 1–5 in the Leaving Certificate syllabus.</p>
     <p>Learning outcomes reproduced from the <a href="https://www.curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf">Leaving Certificate Mathematics syllabus</a> for examination from 2015. © Department of Education and Skills. Source provided by the National Council for Curriculum and Assessment. <a href="https://ncca.ie/en/open-data-and-the-re-use-of-public-sector-information/">Re-use terms</a>.</p>
   </footer>
 <button id="view" type="button" aria-label="Full screen" title="Full screen" aria-pressed="false" hidden>
