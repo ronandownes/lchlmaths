@@ -178,6 +178,10 @@
       .topic .source-equation { overflow: visible; }
     }
     .course-note { margin: .55rem 0 0; font: .94rem/1.5 var(--sans); }
+    [data-level="higher"] .identity { display: grid; grid-template-columns: 1.42em minmax(0, 1fr) 1.42em; }
+    [data-level="higher"] .masthead { text-align: center; }
+    .level-subtitle { display: block; font: 500 .94rem/1.5 var(--sans); color: var(--muted); }
+    .course-note strong { display: block; font-weight: 600; text-wrap: balance; }
     .review-link { display: inline-block; margin: .65rem 0 0; font: .85rem/1.5 var(--sans); }
     .ordinary-content, .ordinary-content .source-equation,
     [data-level="both"] .outcome-link:not(.higher) { color: #606760; }
@@ -1144,9 +1148,16 @@
     const ordinary = level === 'ordinary';
     const higher = level === 'higher';
     document.documentElement.dataset.level = level;
-    const label = ordinary ? 'Ordinary Level' : higher ? 'Higher Level additions' : 'Both levels';
-    document.getElementById('home-title').textContent = 'Leaving Certificate Maths · ' + label;
-    document.title = 'Learning Outcomes · ' + document.getElementById('home-title').textContent;
+    const title = document.getElementById('home-title');
+    const course = 'Leaving Certificate Maths';
+    title.textContent = higher ? course : course + (ordinary ? ' · Ordinary Level' : ' · Both levels');
+    if (higher) {
+      const subtitle = document.createElement('span');
+      subtitle.className = 'level-subtitle';
+      subtitle.textContent = '(Higher Level only)';
+      title.append(' ', subtitle);
+    }
+    document.title = 'Learning Outcomes · ' + title.textContent;
 
     function link(key, text, hash = '') {
       const a = document.createElement('a');
@@ -1159,12 +1170,18 @@
     const note = document.createElement('p');
     note.className = 'course-note';
     if (higher) {
-      const junior = document.createElement('a');
-      junior.href = '/maths-book-pretext/part-jc.html';
-      junior.target = '_top';
-      junior.textContent = 'Junior Cycle book';
-      note.append('Your course includes ', link('lc-ordinary', 'all Ordinary Level outcomes'),
-        ' plus the additions below. Use the ', junior, ' for revision.');
+      function book(part, name) {
+        const a = document.createElement('a');
+        a.href = '/maths-book-pretext/part-' + part + '.html';
+        a.target = '_top';
+        a.textContent = name + ' book';
+        return a;
+      }
+      const reminder = document.createElement('strong');
+      reminder.append('Study the ', book('ol', 'Ordinary Level'), ' just as thoroughly as the ',
+        book('hl', 'Higher Level'), '.');
+      note.append(reminder, 'Your course includes ', link('lc-ordinary', 'all Ordinary Level outcomes'),
+        '. Use the ', book('jc', 'Junior Cycle'), ' for revision.');
     } else if (!ordinary) {
       note.append('Ordinary Level outcomes appear in grey. Higher Level students study both sets.');
     }
