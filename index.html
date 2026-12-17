@@ -1173,6 +1173,9 @@
     for (const topic of document.querySelectorAll('main .topic')) {
       const branch = document.querySelector('.index-tree a[href="#' + topic.id + '"]').closest('li');
       const divider = topic.querySelector('.level-break');
+      // A switching reader can check topic availability even after filtering.
+      topic.dataset.levels = ['shared', 'hl'].filter(name =>
+        topic.querySelector('[data-level="' + name + '"]')).join(' ');
       if (level === 'both') {
         // Mark headings and notes as well as the shared list.
         for (const el of topic.children) {
