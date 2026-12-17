@@ -183,6 +183,7 @@
     .level-subtitle { display: block; font: 500 .94rem/1.5 var(--sans); color: var(--muted); }
     .course-note strong { display: block; font-weight: 600; text-wrap: balance; }
     .review-link { display: inline-block; margin: .65rem 0 0; font: .85rem/1.5 var(--sans); }
+    .review-link + .review-link { margin-left: 1.25rem; }
     .ordinary-content, .ordinary-content .source-equation,
     [data-level="both"] .outcome-link:not(.higher) { color: #606760; }
     @media print { .review-link { display: none; } }
@@ -1212,6 +1213,18 @@
       if (!divider) continue;
       if (ordinary) {
         while (divider.nextElementSibling) divider.nextElementSibling.remove();
+        if (topic.dataset.levels.split(' ').includes('hl')) {
+          const explore = link('lc-higher', 'Explore Higher Level', '#' + topic.id);
+          explore.className = 'review-link';
+          explore.setAttribute('aria-label', 'Explore Higher Level · ' + topic.querySelector('h3').textContent.trim());
+          topic.append(explore);
+        }
+        // Section 9.4 is Higher Level only; its Ordinary Level foundation is 8.14.
+        if (topic.id === 'section-3-1') {
+          const exploreComplex = link('lc-higher', 'Explore Higher Level complex numbers', '#section-4-4');
+          exploreComplex.className = 'review-link';
+          topic.append(exploreComplex);
+        }
       } else {
         for (const el of Array.from(topic.children)) {
           if (el === divider) break;
