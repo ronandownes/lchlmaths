@@ -177,6 +177,11 @@
     @media print {
       .topic .source-equation { overflow: visible; }
     }
+    .course-note { margin: .55rem 0 0; font: .94rem/1.5 var(--sans); }
+    .review-link { display: inline-block; margin: .65rem 0 0; font: .85rem/1.5 var(--sans); }
+    .ordinary-content, .ordinary-content .source-equation,
+    [data-level="both"] .outcome-link:not(.higher) { color: #606760; }
+    @media print { .review-link { display: none; } }
   </style>
 </head>
 <body>
@@ -1131,6 +1136,82 @@
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path class="expand" d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/><path class="shrink" d="M4 9h5V4m11 5h-5V4M9 20v-5H4m11 5v-5h5"/></svg>
 </button>
 <script>
+  // Filter the source *before* building the index. Numbers come from the
+  // combined document and are never recalculated for an individual book.
+  function showMathsLevel() {
+    const requested = new URLSearchParams(location.search).get('level');
+    const level = ['ordinary', 'higher'].includes(requested) ? requested : 'both';
+    const ordinary = level === 'ordinary';
+    const higher = level === 'higher';
+    document.documentElement.dataset.level = level;
+    const label = ordinary ? 'Ordinary Level' : higher ? 'Higher Level additions' : 'Both levels';
+    document.getElementById('home-title').textContent = 'Leaving Certificate Maths · ' + label;
+    document.title = 'Learning Outcomes · ' + document.getElementById('home-title').textContent;
+
+    function link(key, text, hash = '') {
+      const a = document.createElement('a');
+      a.href = '/learning-outcomes/?subject=' + key + hash;
+      a.textContent = text;
+      a.target = '_top';
+      a.dataset.mathsCourse = key;
+      return a;
+    }
+    const note = document.createElement('p');
+    note.className = 'course-note';
+    if (higher) {
+      const junior = document.createElement('a');
+      junior.href = '/maths-book-pretext/part-jc.html';
+      junior.target = '_top';
+      junior.textContent = 'Junior Cycle book';
+      note.append('Your course includes ', link('lc-ordinary', 'all Ordinary Level outcomes'),
+        ' plus the additions below. Use the ', junior, ' for revision.');
+    } else if (!ordinary) {
+      note.append('Ordinary Level outcomes appear in grey. Higher Level students study both sets.');
+    }
+    if (note.childNodes.length) document.getElementById('contents').append(note);
+
+    for (const topic of document.querySelectorAll('main .topic')) {
+      const branch = document.querySelector('.index-tree a[href="#' + topic.id + '"]').closest('li');
+      const divider = topic.querySelector('.level-break');
+      if (level === 'both') {
+        // Mark headings and notes as well as the shared list.
+        for (const el of topic.children) {
+          if (el === divider) break;
+          if (!el.matches('h3,.anchor')) el.classList.add('ordinary-content');
+        }
+        continue;
+      }
+      if (!topic.querySelector(higher ? '[data-level="hl"]' : '[data-level="shared"]')) {
+        branch.remove();
+        topic.remove();
+        continue;
+      }
+      for (const el of branch.querySelectorAll('li.level-break, .outcome-link')) {
+        if (el.matches('.level-break') || el.classList.contains('higher') === ordinary) el.closest('li').remove();
+      }
+      if (!divider) continue;
+      if (ordinary) {
+        while (divider.nextElementSibling) divider.nextElementSibling.remove();
+      } else {
+        for (const el of Array.from(topic.children)) {
+          if (el === divider) break;
+          if (!el.matches('h3,.anchor')) el.remove();
+        }
+        // Keep the familiar fragment identifiers for Graphical and Numerical.
+        for (const h of topic.querySelectorAll('h4')) {
+          if (!h.id) h.id = topic.id + '-' + h.textContent.trim().toLowerCase();
+        }
+        const reference = topic.id === 'section-4-4' ? '#section-3-1-outcome-4' : '#' + topic.id;
+        const review = link('lc-ordinary', 'Review Ordinary Level', reference);
+        review.className = 'review-link';
+        review.setAttribute('aria-label', 'Review Ordinary Level · ' + topic.querySelector('h3').textContent.trim());
+        topic.append(review);
+      }
+      divider.remove();
+    }
+  }
+  showMathsLevel();
+
   const menu = document.getElementById('strand-menu');
   const tree = menu.querySelector('.index-tree');
   const wideScreen = window.matchMedia('(min-width: 52rem)');
