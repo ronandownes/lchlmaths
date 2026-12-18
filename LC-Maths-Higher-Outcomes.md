@@ -259,7 +259,7 @@ In addition, students working at HL should be able to
     - $f(\theta)=a+b\operatorname{Sin}c\theta$
     - $g(\theta)=a+b\operatorname{Cos}c\theta$
 
-    for $a,b,c\in\mathbf{R}$
+    for $a,b,c\in\mathbb{R}$
 - **7.311** solve trigonometric equations such as $\operatorname{Sin} n\theta=0$ and $\operatorname{Cos} n\theta=\frac{1}{2}$ giving all solutions
 - **7.312** use the radian measure of angles
 - **7.313** derive the trigonometric formulae 1, 2, 3, 4, 5, 6, 7, 9 (see appendix)
@@ -271,7 +271,7 @@ Students working at OL should be able to
 
 - **7.41** investigate enlargements and their effect on area, paying attention to
     - centre of enlargement
-    - scale factor $k$ where $0<k<1$, $k>1$  $k\in\mathbf{Q}$
+    - scale factor $k$ where $0<k<1$, $k>1$  $k\in\mathbb{Q}$
 - **7.42** solve problems involving enlargements
 
 ## Strand 8 · Number
@@ -290,23 +290,23 @@ Students working at OL should be able to
 
 Students working at OL should be able to
 
-- **8.11** recognise irrational numbers and appreciate that $\mathbf{R}\ne\mathbf{Q}$
+- **8.11** recognise irrational numbers and appreciate that $\mathbb{R}\ne\mathbb{Q}$
 - **8.12** work with irrational numbers
 - **8.13** revisit the operations of addition, multiplication, subtraction and division in the following domains:
-    - $\mathbf{N}$ of natural numbers
-    - $\mathbf{Z}$ of integers
-    - $\mathbf{Q}$ of rational numbers
-    - $\mathbf{R}$ of real numbers
+    - $\mathbb{N}$ of natural numbers
+    - $\mathbb{Z}$ of integers
+    - $\mathbb{Q}$ of rational numbers
+    - $\mathbb{R}$ of real numbers
 
     and represent these numbers on a number line
-- **8.14** investigate the operations of addition, multiplication, subtraction and division with complex numbers $\mathbf{C}$ in rectangular form $a+ib$
+- **8.14** investigate the operations of addition, multiplication, subtraction and division with complex numbers $\mathbb{C}$ in rectangular form $a+ib$
 - **8.15** illustrate complex numbers on an Argand diagram
 - **8.16** interpret the modulus as distance from the origin on an Argand diagram and calculate the complex conjugate
 - **8.17** develop decimals as special equivalent fractions strengthening the connection between these numbers and fraction and place-value understanding
-- **8.18** consolidate their understanding of factors, multiples, prime numbers in $\mathbf{N}$
+- **8.18** consolidate their understanding of factors, multiples, prime numbers in $\mathbb{N}$
 - **8.19** express numbers in terms of their prime factors
 - **8.110** appreciate the order of operations, including brackets
-- **8.111** express non-zero positive rational numbers in the form $a\times10^n$, where $n\in\mathbf{Z}$ and $1\le a<10$ and perform arithmetic operations on numbers in this form
+- **8.111** express non-zero positive rational numbers in the form $a\times10^n$, where $n\in\mathbb{Z}$ and $1\le a<10$ and perform arithmetic operations on numbers in this form
 
 ---
 
@@ -343,13 +343,13 @@ Students working at OL should be able to
 
 Students working at OL should be able to
 
-- **8.21** solve problems using the rules for indices (where $a,b\in\mathbf{R}$; $p,q\in\mathbf{Q}$; $a^p,a^q\in\mathbf{Q}$; $a,b\ne0$):
+- **8.21** solve problems using the rules for indices (where $a,b\in\mathbb{R}$; $p,q\in\mathbb{Q}$; $a^p,a^q\in\mathbb{Q}$; $a,b\ne0$):
     - $a^p a^q=a^{p+q}$
     - $\frac{a^p}{a^q}=a^{p-q}$
     - $a^0=1$
     - $(a^p)^q=a^{pq}$
-    - $a^{\frac{1}{q}}=\sqrt[q]{a}\quad q\in\mathbf{Z},\ q\ne0,\ a>0$
-    - $a^{\frac{p}{q}}=\sqrt[q]{a^p}=(\sqrt[q]{a})^p\quad p,q\in\mathbf{Z},\ q\ne0,\ a>0$
+    - $a^{\frac{1}{q}}=\sqrt[q]{a}\quad q\in\mathbb{Z},\ q\ne0,\ a>0$
+    - $a^{\frac{p}{q}}=\sqrt[q]{a^p}=(\sqrt[q]{a})^p\quad p,q\in\mathbb{Z},\ q\ne0,\ a>0$
     - $a^{-p}=\frac{1}{a^p}$
     - $(ab)^p=a^p b^p$
     - $\left(\frac{a}{b}\right)^p=\frac{a^p}{b^p}$
@@ -420,10 +420,10 @@ Students working at OL should be able to
 - **9.13** factorise expressions of order 2
 - **9.14** add and subtract expressions of the form
     - $(ax+by+c)\pm\ldots\pm(dx+ey+f)$
-    - $(ax^2+bx+c)\pm\ldots\pm(dx^2+ex+f)$ where $a,b,c,d,e,f\in\mathbf{Z}$
-    - $\frac{a}{bx+c}\pm\frac{p}{qx+r}$ where $a,b,c,p,q,r\in\mathbf{Z}$
+    - $(ax^2+bx+c)\pm\ldots\pm(dx^2+ex+f)$ where $a,b,c,d,e,f\in\mathbb{Z}$
+    - $\frac{a}{bx+c}\pm\frac{p}{qx+r}$ where $a,b,c,p,q,r\in\mathbb{Z}$
 - **9.15** use the associative and distributive properties to simplify expressions of the form
-    - $a(bx\pm cy\pm d)\pm\ldots\pm e(fx\pm gy\pm h)$ where $a,b,c,d,e,f,g,h\in\mathbf{Z}$
+    - $a(bx\pm cy\pm d)\pm\ldots\pm e(fx\pm gy\pm h)$ where $a,b,c,d,e,f,g,h\in\mathbb{Z}$
     - $(x\pm y)(w\pm z)$
 - **9.16** rearrange formulae
 
@@ -441,9 +441,9 @@ In addition, students working at HL should be able to
 Students working at OL should be able to
 
 - **9.21** select and use suitable strategies (graphic, numeric, algebraic, mental) for finding solutions to equations of the form:
-    - $f(x)=g(x)$, with $f(x)=ax+b$, $g(x)=cx+d$ where $a,b,c,d\in\mathbf{Q}$
-    - $f(x)=g(x)$ with $f(x)=\frac{a}{bx+c}\pm\frac{p}{qx+r}$; $g(x)=\frac{e}{f}$ where $a,b,c,e,f,p,q,r\in\mathbf{Z}$
-    - $f(x)=k$ with $f(x)=ax^2+bx+c$ (and not necessarily factorisable) where $a,b,c\in\mathbf{Q}$
+    - $f(x)=g(x)$, with $f(x)=ax+b$, $g(x)=cx+d$ where $a,b,c,d\in\mathbb{Q}$
+    - $f(x)=g(x)$ with $f(x)=\frac{a}{bx+c}\pm\frac{p}{qx+r}$; $g(x)=\frac{e}{f}$ where $a,b,c,e,f,p,q,r\in\mathbb{Z}$
+    - $f(x)=k$ with $f(x)=ax^2+bx+c$ (and not necessarily factorisable) where $a,b,c\in\mathbb{Q}$
 
     and interpret the results
 - **9.22** select and use suitable strategies (graphic, numeric, algebraic, mental) for finding solutions to
@@ -457,7 +457,7 @@ Higher Level
 
 In addition, students working at HL should be able to
 
-- **9.24** select and use suitable strategies (graphic, numeric, algebraic, mental) for finding solutions to equations of the form: $f(x)=g(x)$ with $f(x)=\frac{ax+b}{ex+f}\pm\frac{cx+d}{qx+r}$; $g(x)=k$ where $a,b,c,d,e,f,q,r\in\mathbf{Z}$
+- **9.24** select and use suitable strategies (graphic, numeric, algebraic, mental) for finding solutions to equations of the form: $f(x)=g(x)$ with $f(x)=\frac{ax+b}{ex+f}\pm\frac{cx+d}{qx+r}$; $g(x)=k$ where $a,b,c,d,e,f,q,r\in\mathbb{Z}$
 - **9.25** use the Factor Theorem for polynomials
 - **9.26** select and use suitable strategies (graphic, numeric, algebraic and mental) for finding solutions to
     - cubic equations with at least one integer root
@@ -472,7 +472,7 @@ Students working at OL should be able to
 
 - **9.31** select and use suitable strategies (graphic, numeric, algebraic, mental) for finding solutions to inequalities of the form:
     - $g(x)\le k$, $g(x)\ge k$,
-    - $g(x)<k$, $g(x)>k$, where $g(x)=ax+b$ and $a,b,k\in\mathbf{Q}$
+    - $g(x)<k$, $g(x)>k$, where $g(x)=ax+b$ and $a,b,k\in\mathbb{Q}$
 
 ---
 
@@ -483,8 +483,8 @@ In addition, students working at HL should be able to
 - **9.32** use notation $|x|$
 - **9.33** select and use suitable strategies (graphic, numeric, algebraic, mental) for finding solutions to inequalities of the form:
     - $g(x)\le k$, $g(x)\ge k$;
-    - $g(x)<k$, $g(x)>k$, with $g(x)=ax^2+bx+c$ or $g(x)=\frac{ax+b}{cx+d}$ and $a,b,c,d,k\in\mathbf{Q}$, $x\in\mathbf{R}$
-    - $|x-a|<b$, $|x-a|>b$ and combinations of these, with $a,b,\in\mathbf{Q}$, $x\in\mathbf{R}$
+    - $g(x)<k$, $g(x)>k$, with $g(x)=ax^2+bx+c$ or $g(x)=\frac{ax+b}{cx+d}$ and $a,b,c,d,k\in\mathbb{Q}$, $x\in\mathbb{R}$
+    - $|x-a|<b$, $|x-a|>b$ and combinations of these, with $a,b,\in\mathbb{Q}$, $x\in\mathbb{R}$
 
 ### [9.4 Complex Numbers](https://www.curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf#page=39)
 
@@ -499,10 +499,10 @@ Higher Level
 In addition, students working at HL should be able to
 
 - **9.41** use the Conjugate Root Theorem to find the roots of polynomials
-- **9.42** work with complex numbers in rectangular and polar form to solve quadratic and other equations including those in the form $z^n=a$, where $n\in\mathbf{Z}$ and $z=r\,(\operatorname{Cos}\theta+i\operatorname{Sin}\theta)$
+- **9.42** work with complex numbers in rectangular and polar form to solve quadratic and other equations including those in the form $z^n=a$, where $n\in\mathbb{Z}$ and $z=r\,(\operatorname{Cos}\theta+i\operatorname{Sin}\theta)$
 - **9.43** use De Moivre’s Theorem
-- **9.44** prove De Moivre’s Theorem by induction for $n\in\mathbf{N}$
-- **9.45** use applications such as $n^{\mathrm{th}}$ roots of unity, $n\in\mathbf{N}$, and identities such as $\operatorname{Cos}3\theta=4\operatorname{Cos}^3\theta-3\operatorname{Cos}\theta$
+- **9.44** prove De Moivre’s Theorem by induction for $n\in\mathbb{N}$
+- **9.45** use applications such as $n^{\mathrm{th}}$ roots of unity, $n\in\mathbb{N}$, and identities such as $\operatorname{Cos}3\theta=4\operatorname{Cos}^3\theta-3\operatorname{Cos}\theta$
 
 ## Strand 10 · Functions
 
@@ -523,10 +523,10 @@ Students working at OL should be able to
 - **10.11** recognise that a function assigns a unique output to a given input
 - **10.12** form composite functions
 - **10.13** graph functions of the form
-    - $ax+b$ where $a,b\in\mathbf{Q}$, $x\in\mathbf{R}$
-    - $ax^2+bx+c$ where $a,b,c\in\mathbf{Z}$, $x\in\mathbf{R}$
-    - $ax^3+bx^2+cx+d$ where $a,b,c,d\in\mathbf{Z}$, $x\in\mathbf{R}$
-    - $ab^x$ where $a\in\mathbf{N}$, $b,x\in\mathbf{R}$
+    - $ax+b$ where $a,b\in\mathbb{Q}$, $x\in\mathbb{R}$
+    - $ax^2+bx+c$ where $a,b,c\in\mathbb{Z}$, $x\in\mathbb{R}$
+    - $ax^3+bx^2+cx+d$ where $a,b,c,d\in\mathbb{Z}$, $x\in\mathbb{R}$
+    - $ab^x$ where $a\in\mathbb{N}$, $b,x\in\mathbb{R}$
 - **10.14** interpret equations of the form $f(x)=g(x)$ as a comparison of the above functions
 - **10.15** use graphical methods to find approximate solutions to
     - $f(x)=0$
@@ -550,8 +550,8 @@ In addition, students working at HL should be able to
     - find the roots and turning points
     - sketch the function
 - **10.112** graph functions of the form
-    - $ax^2+bx+c$ where $a,b,c\in\mathbf{Q}$, $x\in\mathbf{R}$
-    - $ab^x$ where $a,b\in\mathbf{R}$
+    - $ax^2+bx+c$ where $a,b,c\in\mathbb{Q}$, $x\in\mathbb{R}$
+    - $ab^x$ where $a,b\in\mathbb{R}$
     - logarithmic
     - exponential
     - trigonometric
@@ -589,8 +589,8 @@ In addition, students working at HL should be able to
 - **10.29** recognise integration as the reverse process of differentiation
 - **10.210** use integration to find the average value of a function over an interval
 - **10.211** integrate sums, differences and constant multiples of functions of the form
-    - $x^a$ where $a\in\mathbf{Q}$
-    - $a^x$ where $a\in\mathbf{R}$, $a>0$
-    - $\operatorname{Sin} ax$ where $a\in\mathbf{R}$
-    - $\operatorname{Cos} ax$ where $a\in\mathbf{R}$
+    - $x^a$ where $a\in\mathbb{Q}$
+    - $a^x$ where $a\in\mathbb{R}$, $a>0$
+    - $\operatorname{Sin} ax$ where $a\in\mathbb{R}$
+    - $\operatorname{Cos} ax$ where $a\in\mathbb{R}$
 - **10.212** determine areas of plane regions bounded by polynomial and exponential curves
